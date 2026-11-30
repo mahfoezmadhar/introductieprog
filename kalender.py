@@ -63,7 +63,9 @@ def days_in_month(month: int, year: int) -> int:
         dag = 30
     elif month == 2:
         if is_leap_year:
-            dagen = 
+            dagen = 29
+        else:
+            dagen = 28
         
         
         
