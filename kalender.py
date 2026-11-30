@@ -26,7 +26,7 @@ def days_from_1800(month: int, year: int) -> int:
 
 def days_from_1800_until_year(end_year: int) -> int:
     """
-    >>> days_from_1800_until_year()
+    >>> days_from_1800_until_year(2010)
     0
     >>> days_from_1800_until_year(1801)
     365
