@@ -16,5 +16,4 @@ if __name__ == '__main__':
     energy = int(input("Hoeveel energiedrankjes?"))
     cola = int(input("Hoeveel glazen cola?"))
     cafeine = coffee * 90 + tea * 45 + energy * 80 + cola * 40
-    print (f"Je krijgt {calculate_cafeine(coffee, tea, energy, cola)} 
-    mg cafeïne binnen.")
+    print (f"Je krijgt {calculate_cafeine(coffee, tea, energy, cola)} mg cafeïne binnen.")
