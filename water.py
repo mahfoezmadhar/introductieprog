@@ -5,6 +5,7 @@ def hoeveelheid_water(minuten: int) -> int:
     >>> hoeveelheid_water(2)
     24
     """
+    return minuut * 12
 
 if __name__ == '__main__':
     <vraag input, roep functie aan, en print resultaat
