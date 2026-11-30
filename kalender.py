@@ -57,9 +57,6 @@ def days_in_month(month: int, year: int) -> int:
     Gebruikt `is_leap_year`.
     """
 
-    else:
-        if month == 2:
-            dagen = 28
     if month in (1, 3, 5, 7, 8, 10, 12):
         dagen = 31
     elif month in (2, 4, 6, 9, 11):
