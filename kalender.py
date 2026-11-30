@@ -59,6 +59,7 @@ def days_in_month(month: int, year: int) -> int:
     31
     >>> days_in_month(8, 2026)
     31
+    >>> days_in_month
     """
 
     if month in (1, 3, 5, 7, 8, 10, 12):
