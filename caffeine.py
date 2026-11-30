@@ -17,4 +17,3 @@ if __name__ == '__main__':
     cola = int(input("Hoeveel glazen cola?"))
     print
     (f"Je krijgt {calculate_cafeine(coffee, tea, energy, cola)} mg cafeïne binnen.")
-    
