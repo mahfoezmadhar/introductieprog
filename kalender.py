@@ -1,7 +1,7 @@
 # 1 januari 1800 is een woensdag
 START_DAY = 3
 
-def is_leap_year(year1: int) -> bool:
+def is_leap_year(year: int) -> bool:
     """
     >>> is_leap_year(2010)
     False
