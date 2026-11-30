@@ -38,7 +38,7 @@ def days_from_1800_until_year(year: int) -> int:
     """
     aantal_dagen = 0
     for index in range(1800, year):
-        if (year % 4 == 0 or year % 400 == 0) and year % 100 != 0:
+        if is_leap_year(year):
             aantal_dagen += 366
         else:
             aantal_dagen += 365
