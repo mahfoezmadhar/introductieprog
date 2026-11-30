@@ -12,7 +12,7 @@ def is_leap_year(year1: int) -> bool:
     >>> is_leap_year(1940)
     True
     """
-    if (year % 4 == 0 or year % 400 == 0) and year % 100 != 0:
+    if (year1 % 4 == 0 or year1 % 400 == 0) and year1 % 100 != 0:
         return True
     else:
         return False
