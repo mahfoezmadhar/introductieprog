@@ -14,4 +14,5 @@ if __name__ == '__main__':
     tea = int(input("Hoeveel koppen thee?"))
     energy = int(input("Hoeveel energiedrankjes?"))
     cola = int(input("Hoeveel glazen cola?"))
-    print(f"Je krijgt {calculate_cafeine(coffee, tea, energy, cola} mg cafeïne binnen.")
+    print(
+        f"Je krijgt {calculate_cafeine(coffee, tea, energy, cola} mg cafeïne binnen.")
