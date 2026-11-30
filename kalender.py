@@ -62,7 +62,6 @@ def days_in_month(month: int, year: int) -> int:
     else:
         if month == 2:
             dagen = 28
-        dagen = 28
     if mo
         
         
