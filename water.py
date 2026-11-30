@@ -9,4 +9,4 @@ def hoeveelheid_water(minuten: int) -> int:
 
 if __name__ == '__main__':
     int(input("Hoeveel minuten douche je?"))
-    
+    print
