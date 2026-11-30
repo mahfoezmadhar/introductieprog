@@ -33,7 +33,7 @@ def days_from_1800_until_year(end_year: int) -> int:
     >>> days_from_1800_until_year(1805)
     1826
     >>> days_from_1800_until_year(2010)
-    76700
+    76701
     
     """
     aantal_dagen = 0
