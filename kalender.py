@@ -64,7 +64,7 @@ def days_in_month(month: int, year: int) -> int:
             dagen = 28
     if month in (1, 3, 5, 7, 8, 10, 12):
         dagen = 31
-    
+    elif month in (2,)
         
         
         
