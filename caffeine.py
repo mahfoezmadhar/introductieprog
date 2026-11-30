@@ -5,7 +5,7 @@ def calculate_cafeine(coffee: int, tea: int, energy: int, cola: int) -> int:
     >>> calculate_cafeine(2, 0, 2, 0)
     340
     >>> calculate_cafeine(0, 0, 0, 1)
-    
+    450
     """
 
 if __name__ == '__main__':
