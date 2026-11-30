@@ -8,5 +8,5 @@ def hoeveelheid_water(minuten: int) -> int:
     return minuut * 12
 
 if __name__ == '__main__':
-    int(input("Hoeveel minuten douche je?"))
+    minut = int(input("Hoeveel minuten douche je?"))
     print(hoeveelheid_water(minuut))
