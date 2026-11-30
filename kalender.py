@@ -6,7 +6,7 @@ def is_leap_year(year: int) -> bool:
     >>> is_leap_year(2010)
     False
     >>> is_leap_year(2000)
-    Tr
+    True
     >>> is_leap_year(1901)
     False
     >>> is_leap_year(1940)
