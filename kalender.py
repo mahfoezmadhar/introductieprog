@@ -55,7 +55,7 @@ def days_in_month(month: int, year: int) -> int:
     """
     >>> days_in_month(2,2008)
     29
-    >>> days_in_month(8, 2010):
+    >>> days_in_month(8, 2010)
     
     """
 
