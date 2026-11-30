@@ -53,7 +53,8 @@ def days_until_month(month: int, year: int) -> int:
 
 def days_in_month(month: int, year: int) -> int:
     """
-    >>> days_in_month(2)
+    >>> days_in_month(2,2008)
+    
     """
 
     if month in (1, 3, 5, 7, 8, 10, 12):
