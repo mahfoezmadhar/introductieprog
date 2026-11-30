@@ -57,7 +57,8 @@ def days_in_month(month: int, year: int) -> int:
     Gebruikt `is_leap_year`.
     """
     if is_leap_year(year):
-        
+        if month == 2:
+            
         
 
 def display_calendar(month: int, year: int) -> None:
