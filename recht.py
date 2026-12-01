@@ -29,7 +29,8 @@ def is_same_square(ax_length: int, ay_length: int, bx_length: int, by_length: in
     >>> is_same_square(4, 4, 4, 5)
     False
     """
-    if is_same_square
+    if is_same_square(ax_length
+    )
 
 def calculate_length(c1: int, c2: int) -> int:
     """
