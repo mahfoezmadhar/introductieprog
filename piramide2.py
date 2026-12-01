@@ -8,7 +8,7 @@ def piramide(hoogte: int) -> none:
     >>> piramide(3)
       ##
      ###
-####
+    ####
     """
     hekje = 1
     spatie = hoogte - 2
