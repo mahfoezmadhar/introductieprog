@@ -61,6 +61,6 @@ if __name__ == '__main__':
     y2b = int(input("Geef de y2 van B:"))
     ax_length = abs(x2a - x1a)
     ay_length = abs(y2a - y1a)
-    ax_length = abs(x2a - x1a)
+    bx_length = abs(x2a - x1a)
     
     
