@@ -7,3 +7,4 @@ def piramide(hoogte: int) -> none:
     >>> print_piramide(2)
      ##
     ###
+    """
