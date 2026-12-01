@@ -18,7 +18,7 @@ def piramide(hoogte: int) -> none:
             print('#', end='')
             j += 1
         print()
-                spatie -= 1
+        spatie -= 1
         hekje += 1
 
 
