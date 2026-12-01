@@ -31,7 +31,7 @@ def is_same_square(ax_length: int, ay_length: int, bx_length: int, by_length: in
     """
     if(
     is_same_square(ax_length, ay_length, bx_length, by_length) 
-    and 
+    and (ax_length == ay_length
 
 def calculate_length(c1: int, c2: int) -> int:
     """
