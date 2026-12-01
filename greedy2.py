@@ -8,7 +8,7 @@ def count_coins(cents: int) -> int:
     1
     >>> count_coins(10)
     1
-    >>> count_coins(25)
+    >>> count_coins(402)
     1
     >>> count_coins(30)
     2
