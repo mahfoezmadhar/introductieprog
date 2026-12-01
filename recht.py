@@ -11,6 +11,7 @@ def is_same_rectangle(ax_length: int, ay_length: int, bx_length: int, by_length:
     >>> is_same_rectangle(7, 4, 3, 6)
     False
     """
+    
 
 def is_same_square(ax_length: int, ay_length: int, bx_length: int, by_length: int) -> TODO:
     """
