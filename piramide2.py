@@ -35,7 +35,7 @@ def piramide(hoogte: int) -> none:
 if __name__ == '__main__':
     hoogte = int(input("Hoe hoog moet de piramide zijn? "))
 
-    while hoogte <= 0 or aantal > 23:
+    while hoogte <= 0 or hoogte > 23:
         hoogte = int(input("Hoe hoog moet de piramide zijn? "))
 
     piramide(hoogte)
