@@ -63,8 +63,6 @@ if __name__ == '__main__':
     ay_length = abs(y2a - y1a)
     bx_length = abs(x2b - x1b)
     by_length = abs(y2b - y1b)
-    if is_same_rectangle(ax_length, ay_length, bx_length, by_length) == True:
-        print("De rechthoeken zijn gelijk!")
     if is_same_square(ax_length, ay_length, bx_length, by_length) == True:
         print("De rechthoeken zijn gelijk!")
         print("En ze zijn ook nog vierkant!")
