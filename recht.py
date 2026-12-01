@@ -63,7 +63,7 @@ if __name__ == '__main__':
     ay_length = abs(y2a - y1a)
     bx_length = abs(x2b - x1b)
     by_length = abs(y2b - y1b)
-    if is_same_rectangle(ax_length: int, ay_length: int, bx_length: int, by_length: int) == True:
+    if is_same_rectangle(ax_length: int, ay_length: int, bx_length: int, by_length) == True:
         
     
     
