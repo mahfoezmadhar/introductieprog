@@ -35,3 +35,4 @@ def total_costs(km: int, nights: int) -> int:
 
 if __name__ == '__main__':
     km = int(input("Hoe ver ga je weg in kilometers?"))
+    
