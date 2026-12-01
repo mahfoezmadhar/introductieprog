@@ -1,1 +1,2 @@
-def piramide(hoogte: int)
+def piramide(hoogte: int) -> none:
+    
