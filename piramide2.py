@@ -7,4 +7,4 @@ def piramide(hoogte: int) -> none:
     ###
     """
     for index in range(hoogte + 1):
-        
+        hekjes
