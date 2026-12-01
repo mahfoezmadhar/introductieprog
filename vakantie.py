@@ -24,7 +24,8 @@ def overnight_costs(nights: int) -> float:
 def total_costs(km: int, nights: int) -> int:
     """
     total_costs(1250, 5)
-    
+    625
+
     """
 
 if __name__ == '__main__':
