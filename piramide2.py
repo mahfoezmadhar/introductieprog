@@ -36,6 +36,6 @@ if __name__ == '__main__':
     aantal = int(input("Hoe hoog moet de piramide zijn? "))
 
     while aantal <= 0 or aantal > 23:
-        aantal = int(input("Hoe hoog moet de piramide zijn? "))
+        hoogte = int(input("Hoe hoog moet de piramide zijn? "))
 
     piramide(hoogte)
