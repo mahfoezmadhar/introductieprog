@@ -51,10 +51,10 @@ def calculate_length(c1: int, c2: int) -> int:
     return abs(c2 - c1)
 
 if __name__ == '__main__':
-    x1 = int(input("Geef de x1 van A:"))
-    x2 = int(input("Geef de x2 van A:"))
-    y1 = int(input("Geef de y1 van A:"))
-    y2 = int(input("Geef de y2 van A:"))
+    x1a = int(input("Geef de x1 van A:"))
+    x2a = int(input("Geef de x2 van A:"))
+    y1a = int(input("Geef de y1 van A:"))
+    y2a = int(input("Geef de y2 van A:"))
     x1 = int(input("Geef de x1 van A:"))
     x2 = int(input("Geef de x2 van A:"))
     y1 = int(input("Geef de y1 van A:"))
