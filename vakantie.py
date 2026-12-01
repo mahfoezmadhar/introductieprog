@@ -31,6 +31,7 @@ def total_costs(km: int, nights: int) -> int:
     1281
 
     """
+    
 
 if __name__ == '__main__':
     <Schrijf hier code die input van de gebruiker opvraagt,
