@@ -8,7 +8,7 @@ def piramide(hoogte: int) -> none:
     """
     hekje = 1
     spatie = hoogte
-    for index in range(hoogte + 1):
+    for index in range(hoogte):
         i = 0
         j = 0
         spatie -= 1
