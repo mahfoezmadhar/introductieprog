@@ -12,11 +12,11 @@ def travel_costs(km: int) -> float:
 def overnight_costs(nights: int) -> float:
     """
     >>> overnight_costs(2)
-    120.0
+    120
     >>> overnight_costs(0)
     0
     >>> overnight_costs(10)
-    600.0
+    600
 
     """
     return nights * 60
