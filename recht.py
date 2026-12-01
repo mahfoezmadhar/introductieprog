@@ -63,6 +63,6 @@ if __name__ == '__main__':
     ay_length = abs(y2a - y1a)
     bx_length = abs(x2b - x1b)
     by_length = abs(y2b - y1b)
-    print()
+    
     
     
