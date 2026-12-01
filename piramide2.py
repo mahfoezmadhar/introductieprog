@@ -1,8 +1,8 @@
 def piramide(hoogte: int) -> none:
     """
-    >>> print_piramide(1)
+    >>> piramide(1)
     ##
-    >>> print_piramide(2)
+    >>> piramide(2)
      ##
     ###
     """
