@@ -47,6 +47,7 @@ def calculate_length(c1: int, c2: int) -> int:
     >>> calculate_length(-8, -3)
     5
     """
+    
 
 if __name__ == '__main__':
     <Hoofdprogramma>
