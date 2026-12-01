@@ -31,7 +31,9 @@ def count_coins(cents: int) -> int:
     return aantal_munten
 
 if __name__ == '__main__':
-    cents = round(float(input("Hoeveel wisselgeld? ")) * 100)
-    while cents < 0:
-      cents = round(float(input("Hoeveel wisselgeld? ")) * 100)
+    hoeveel = float(input("Hoeveel wisselgeld moet er gegeven worden?"))
+    while hoeveel < 0:
+        hoeveel = float(input("Hoeveel wisselgeld moet er gegeven worden?"))
+    cents = round(int(hoeveel * 100))
+        
     print(count_coins(cents))
