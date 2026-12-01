@@ -7,7 +7,7 @@ def travel_costs(km: int) -> float:
     
     """
     reiskosten = 0.13 * 2 * km
-    return reiskosten)
+    return reiskosten
 
 def overnight_costs(nights: int) -> float:
     """
