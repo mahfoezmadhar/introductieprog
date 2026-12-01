@@ -1,6 +1,7 @@
 def travel_costs(km: int) -> float:
     """
     >>> travel_costs(1250)
+    22
     
     """
 
