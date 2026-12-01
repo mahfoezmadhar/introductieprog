@@ -54,3 +54,4 @@ if __name__ == '__main__':
     x1 = int(input("Geef de x1 van A:"))
     x2 = int(input("Geef de x2 van A:"))
     y1 = int(input("Geef de y1 van A:"))
+    
