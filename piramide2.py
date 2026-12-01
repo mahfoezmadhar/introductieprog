@@ -20,7 +20,6 @@ def piramide(hoogte: int) -> none:
             print('#', end='')
             j += 1
         print()
-    return ()
 
 
 
