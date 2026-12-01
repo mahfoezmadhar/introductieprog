@@ -6,6 +6,7 @@ def count_coins(cents: int) -> int:
     aantal_munten = 0
     while cents >= 25:
         cents -= 25
+        aantal_munten += 1
         
 
 if __name__ == '__main__':
