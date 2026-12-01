@@ -30,7 +30,7 @@ def total_costs(km: int, nights: int) -> int:
     >>> total_costs(1425, 0)
     371
     """
-    return round(travel_costs(km) + overnight_costs(nights) + 0.5)
+    return round(travel_costs(km) + overnight_costs(nights) + 0.1)
 
 if __name__ == '__main__':
     km = int(input("Hoe ver ga je weg in kilometers?"))
