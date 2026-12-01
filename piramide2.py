@@ -9,4 +9,4 @@ def piramide(hoogte: int) -> none:
     helke = 2
     spatie = (hoogte + 1) - 2
     for index in range(hoogte + 1):
-        while spatie <= 
+        while s
