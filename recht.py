@@ -1,6 +1,6 @@
 def is_same_rectangle(ax_length: int, ay_length: int, bx_length: int, by_length: int) -> TODO:
     """
- >>> is_same_rectangle(7, 4, 7, 4)
+    >>> is_same_rectangle(7, 4, 7, 4)
 True
 >>> is_same_rectangle(5, 5, 5, 5)
 True
