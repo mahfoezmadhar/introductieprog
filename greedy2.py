@@ -10,7 +10,8 @@ def count_coins(cents: int) -> int:
     while cents >= 10:
         cents -= 10
         aantal_munten += 1
-    while cents >= 
+    while cents >= 5:
+        
 
 if __name__ == '__main__':
     <Vraag om het bedrag tot het geldig is, zet het om naar centen,
