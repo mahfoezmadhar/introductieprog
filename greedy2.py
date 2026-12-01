@@ -31,3 +31,4 @@ def count_coins(cents: int) -> int:
 
 if __name__ == '__main__':
     cents = int(input("Hoeveel wisselgeld moet er gegeven worden?"))
+    
