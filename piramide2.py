@@ -6,4 +6,4 @@ def piramide(hoogte: int) -> none:
      ##
     ###
     """
-    for index in range
+    for index in range()
