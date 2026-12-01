@@ -59,6 +59,6 @@ if __name__ == '__main__':
     x2b = int(input("Geef de x2 van B:"))
     y1b = int(input("Geef de y1 van B:"))
     y2b = int(input("Geef de y2 van B:"))
-    ax_length
+    ax_length = 
     
     
