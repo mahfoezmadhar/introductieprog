@@ -57,7 +57,7 @@ if __name__ == '__main__':
     y2a = int(input("Geef de y2 van A:"))
     x1b = int(input("Geef de x1 van b:"))
     x2b = int(input("Geef de x2 van b:"))
-    y1b = int(input("Geef de y1 van A:"))
+    y1b = int(input("Geef de y1 van b:"))
     y2b = int(input("Geef de y2 van A:"))
     
     
