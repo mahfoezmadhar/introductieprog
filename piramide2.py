@@ -13,3 +13,4 @@ def piramide(hoogte: int) -> none:
         while i <= spatie:
             print(' ', end='')
             i += 1
+        while 
