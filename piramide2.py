@@ -11,6 +11,9 @@ def piramide(hoogte: int) -> none:
     i = 0
     j = 0
     for index in range(hoogte + 1):
+        i = 0
+        j = 0
+        spatie -= 1
         while i <= spatie:
             print(' ', end='')
             i += 1
