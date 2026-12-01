@@ -36,4 +36,4 @@ if __name__ == '__main__':
     km = int(input("Hoe ver ga je weg in kilometers?"))
     nights = int(input("Hoe veel nachten is je verblijf?"))
     totaal = total_costs(km, nights)
-    print(f"Jouw vakantie kost: {total_costs}")
+    print(f"Jouw vakantie kost: {totaal}")
