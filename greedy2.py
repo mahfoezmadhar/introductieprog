@@ -7,13 +7,13 @@ def count_coins(cents: int) -> int:
     >>> count_coins(5)
     1
     >>> count_coins(10)
-1
->>> count_coins(25)
-1
->>> count_coins(30)
-2
->>> count_coins(41)
-4
+    1
+    >>> count_coins(25)
+    1
+    >>> count_coins(30)
+    2
+    >>> count_coins(41)
+    4
     """
     aantal_munten = 0
     while cents >= 25:
