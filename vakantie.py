@@ -16,7 +16,8 @@ def overnight_costs(nights: int) -> float:
     >>> overnight_costs(0)
     0
     >>> overnight_costs(10)
-    
+    60
+
     """
 
 def total_costs(km: int, nights: int) -> int:
