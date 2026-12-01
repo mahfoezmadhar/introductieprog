@@ -28,6 +28,7 @@ def total_costs(km: int, nights: int) -> int:
     >>> total_costs(800, 10)
     808
     >>> total_costs(2159, 12)
+    1281
 
     """
 
