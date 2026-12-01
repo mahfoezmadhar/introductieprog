@@ -30,4 +30,4 @@ def count_coins(cents: int) -> int:
         aantal_munten += 1
 
 if __name__ == '__main__':
-    cents = int(input())
+    cents = int(input(""))
