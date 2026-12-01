@@ -7,4 +7,5 @@ def piramide(hoogte: int) -> none:
     ###
     """
     helke = 2
+    spatie 
     for index in range(hoogte + 1):
