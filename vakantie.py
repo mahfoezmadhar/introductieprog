@@ -24,11 +24,11 @@ def overnight_costs(nights: int) -> float:
 def total_costs(km: int, nights: int) -> int:
     """
     >>> total_costs(1250, 5)
-    625.0
+    625
     >>> total_costs(800, 10)
-    808.0
+    808
     >>> total_costs(2159, 12)
-    1281.0
+    1281
     """
     return round(travel_costs(km) + overnight_costs(nights))
 
