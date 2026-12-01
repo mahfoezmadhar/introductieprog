@@ -38,4 +38,4 @@ if __name__ == '__main__':
     while aantal <= 0 or aantal > 23:
         aantal = int(input("Hoe hoog moet de piramide zijn? "))
 
-    print_piramide(aantal)
+    piramide(aantal)
