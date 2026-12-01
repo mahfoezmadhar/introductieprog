@@ -64,6 +64,7 @@ if __name__ == '__main__':
     bx_length = abs(x2b - x1b)
     by_length = abs(y2b - y1b)
     if is_same_rectangle(ax_length, ay_length, bx_length, by_length) == True:
+        print("")
         
     
     
