@@ -14,16 +14,16 @@ def is_same_rectangle(ax_length: int, ay_length: int, bx_length: int, by_length:
 
 def is_same_square(ax_length: int, ay_length: int, bx_length: int, by_length: int) -> TODO:
     """
- >>> is_same_square(4, 4, 4, 4)
-True
->>> is_same_square(1, 1, 1, 1)
-True
->>> is_same_square(4, 4, 5, 5)
-False
->>> is_same_square(7, 4, 7, 4)
-False
->>> is_same_square(4, 4, 4, 5)
-False
+    >>> is_same_square(4, 4, 4, 4)
+    True
+    >>> is_same_square(1, 1, 1, 1)
+    True
+    >>> is_same_square(4, 4, 5, 5)
+    False
+    >>> is_same_square(7, 4, 7, 4)
+    False
+        >>> is_same_square(4, 4, 4, 5)
+    False
     """
 
 def calculate_length(c1: int, c2: int) -> int:
