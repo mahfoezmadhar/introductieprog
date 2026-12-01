@@ -22,9 +22,9 @@ def is_same_square(ax_length: int, ay_length: int, bx_length: int, by_length: in
     True
     >>> is_same_square(1, 1, 1, 1)
     True
-    >>> is_same_square(4, 4, 5, 5)
+    >>> is_same_square(4, 4, 7, 5)
     False
-    >>> is_same_square(7, 4, 7, 4)
+    >>> is_same_square(7, 8, 7, 4)
     False
     >>> is_same_square(4, 4, 4, 5)
     False
