@@ -19,7 +19,7 @@ def overnight_costs(nights: int) -> float:
     600
 
     """
-    return nights * 60
+    return nights * 60.0
 
 def total_costs(km: int, nights: int) -> int:
     """
