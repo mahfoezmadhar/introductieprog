@@ -1,7 +1,19 @@
 def count_coins(cents: int) -> int:
     """
-    Berekent het minimale aantal munten (25, 10, 5 en 1 cent)
-    waarmee het bedrag `cents` kan worden teruggegeven.
+>>> count_coins(1)
+1
+>>> count_coins(4)
+4
+>>> count_coins(5)
+1
+>>> count_coins(10)
+1
+>>> count_coins(25)
+1
+>>> count_coins(30)
+2
+>>> count_coins(41)
+4
     """
     aantal_munten = 0
     while cents >= 25:
