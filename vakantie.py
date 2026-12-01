@@ -16,7 +16,7 @@ def overnight_costs(nights: int) -> float:
     >>> overnight_costs(0)
     0
     >>> overnight_costs(10)
-    60
+    60.0
 
     """
     return nights * 60
