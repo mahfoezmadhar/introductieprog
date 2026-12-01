@@ -15,6 +15,7 @@ def overnight_costs(nights: int) -> float:
     120
     >>> overnight_costs(0)
     0
+    >>> overnight_costs(10)
     
     """
 
