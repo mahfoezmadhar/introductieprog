@@ -20,6 +20,7 @@ def piramide(hoogte: int) -> none:
         while j <= hekje:
             print('#', end='')
             j += 1
+            print()
     return ()
 
 
