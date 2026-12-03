@@ -1,7 +1,7 @@
 def shout(tekst: str) -> str:
     
     """
-    
+    >>> shout()
     
     """
     nieuwe_tekst = ""
