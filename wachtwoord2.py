@@ -15,9 +15,7 @@ def check_length(password: str) -> bool:
 
 def check_letter(password: str) -> bool:
     """
-    Controleer of het wachtwoord zowel een grote als een
-    kleine letter bevat.
-    Gebruik een loop om door password te lopen.
+    >>> password('')
     """
     teller1 = 0
     teller2 = 0
