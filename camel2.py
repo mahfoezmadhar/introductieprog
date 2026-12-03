@@ -1,1 +1,1 @@
-def camel()
+def camel(tekst: str)
