@@ -3,7 +3,7 @@ def compare(word1: str, word2: str) -> int:
     >>> compare('Taylor', 'Lana')
     1
     >>> compare('shark', 'sword')
-    1
+    -1
     >>> compare('Daantje', 'Daan')
     -1
     >>> compare('amanda', 'Amanda')
