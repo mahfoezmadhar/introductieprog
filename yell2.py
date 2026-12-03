@@ -10,7 +10,8 @@ def yell(tekst: str) -> str:
     """
     nieuwe_zin = ""
     for index in tekst:
-        if index not in "?!"
+        if index not in "?!":
+            
     
     
     
