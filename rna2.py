@@ -13,4 +13,11 @@ def transcribe_dna_to_rna(dna: str) -> str:
     """
 
 if __name__ == '__main__':
-    <Hoofdprogramma>
+    if __name__ == "__main__":
+    dna = input("DNA: ")
+
+    if check_input(dna):
+        rna = transcribe_dna_to_rna(dna)
+        print(f"RNA: {rna}")
+    else:
+        print("That is not a valid DNA string")
