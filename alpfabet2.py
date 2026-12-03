@@ -24,4 +24,4 @@ if __name__ == '__main__':
     elif compare(word1, word2) == -1: 
         print(f"{word2} first")
     else:
-        print("No need to decide")
+        print("No need to decide!")
