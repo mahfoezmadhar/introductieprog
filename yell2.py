@@ -4,7 +4,7 @@ def yell(tekst: str) -> str:
     'Who the hell put the muffins the freezer??'
     >>> yell('Cringe? CRINGE!')
     'Cringe?? CRINGE!!'
-    >>> yell("Can't shake it off of me!')
+    >>> yell("Can't shake it off of me!")
     'Can't shake it off of me!!'
 
     """
