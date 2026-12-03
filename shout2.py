@@ -7,6 +7,7 @@ def shout(tekst: str) -> str:
     'HALLO'
     >>> shout('mijn naam is mooi!')
     
+    
     """
     nieuwe_tekst = ""
     for index in tekst:
