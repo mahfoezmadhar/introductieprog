@@ -10,7 +10,8 @@ def compare(word1: str, word2: str) -> int:
     while i <= word1 and i <= word2:
         if word1[i] < word2[i]:
             return word1
-        elif word1[i] = word2[i]
+        elif word1[i] = word2[i]:
+            i += 1
 
 if __name__ == '__main__':
     <Hoofdprogramma>
