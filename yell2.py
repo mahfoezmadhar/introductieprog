@@ -5,7 +5,7 @@ def yell(tekst: str) -> str:
     >>> yell('Cringe? CRINGE!')
     'Cringe?? CRINGE!!'
     >>> yell("Can't shake it off of me!")
-    'Can't shake it off of me!!"
+    "Can't shake it off of me!!"
 
     """
     nieuwe_zin = ""
