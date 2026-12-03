@@ -19,7 +19,7 @@ def calculate_grade(text: str) -> int:
         if index not in "!., ":
             letters += 1
         elif index in " ":
-            sentences += 1
+            words += 1
         elif index in "!.?":
             aantal_zinnen += 1
     
