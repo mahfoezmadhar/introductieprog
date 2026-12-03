@@ -1,6 +1,6 @@
 def camel(tekst: str) -> str:
     """
-    >>> camel()
+    >>> camel('check')
     
     """
     nieuwe_tekst = ""
