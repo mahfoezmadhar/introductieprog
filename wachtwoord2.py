@@ -36,7 +36,7 @@ def check_number(password: str) -> bool:
     Gebruik een loop om door password te lopen.
     """
     for index in password:
-        if not index.isalpha():
+        if not index.isdigit:
             return True
 
 def check_password(password: str) -> bool:
