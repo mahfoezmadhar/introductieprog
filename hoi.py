@@ -1,2 +1,4 @@
 password = 'Hoeohdfeofiedejde'
-print(len(password))
+if len(password) >= 8:
+    print(True)
+print(False)
