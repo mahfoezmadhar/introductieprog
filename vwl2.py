@@ -2,7 +2,7 @@ def remove_vowels(tekst: str) -> str:
     """
     remove_vowels('just setting up my twitter')
     'jst sttng p my twttr'
-    remove_vowels
+    >>> 
     
     
     """
