@@ -12,7 +12,7 @@ def calculate_grade(text: str) -> int:
     ...     "Horatio, than are dreamt of in your philosophy.")
     
     """
-    aantal_letters = 0
+    letters = 0
     aantal_woorden = 1
     aantal_zinnen = 0
     for index in text:
