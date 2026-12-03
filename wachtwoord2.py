@@ -23,7 +23,7 @@ def check_letter(password: str) -> bool:
     teller2 = 0
     for index in password:
         if index.isupper():
-            teller += 1 
+            teller1 += 1 
         if index.islower():
             teller2 += 1
 
