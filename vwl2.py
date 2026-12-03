@@ -11,5 +11,5 @@ def remove_vowels(tekst: str) -> str:
     return nieuwe_zin
     
     
-    
+    if __name__ == '__main__':
             
