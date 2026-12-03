@@ -14,7 +14,7 @@ def compare(word1: str, word2: str) -> int:
     if word1.lower() == word2.lower():
         return 0
     if len(word1) >= len(word2):
-        if len(word1) < len(word2):
+        if len(word1) > len(word2):
             return 1
         while i < len(word2) and i < len(word2):
             if word1[i] < word2[i]:
