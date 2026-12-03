@@ -3,6 +3,7 @@ def camel(tekst: str) -> str:
     
     
     """
+    nieuwe_tekst = ""
     for index in tekst:
         if
         
