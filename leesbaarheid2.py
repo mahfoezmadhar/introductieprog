@@ -19,7 +19,7 @@ def calculate_grade(text: str) -> int:
     words = 1
     sentences = 0
     for index in text:
-        if index.isalpha() ":
+        if index.isalpha():
             letters += 1
         elif index in " ":
             words += 1
