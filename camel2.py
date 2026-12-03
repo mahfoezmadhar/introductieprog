@@ -19,4 +19,4 @@ def convert(tekst: str) -> str:
         
 if __name__ == '__main__':
     tekst = input("camelCase: ")
-    print(f"snake_case: {convert(text)}")
+    print(f"snake_case: {convert(tekst)}")
