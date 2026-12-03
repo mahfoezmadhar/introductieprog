@@ -1,4 +1,4 @@
-def camel(tekst: str) -> str:
+def convert(tekst: str) -> str:
     """
     >>> camel('check')
     'check'
