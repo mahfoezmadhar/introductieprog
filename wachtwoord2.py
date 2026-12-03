@@ -39,7 +39,7 @@ def check_number(password: str) -> bool:
     True
     >>> check_number('hallo')
     False
-    >>> password('mahfoez08')
+    >>> check_number('mahfoez08')
     True
     """
     for index in password:
