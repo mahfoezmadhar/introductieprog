@@ -1,6 +1,6 @@
 def compare(word1: str, word2: str) -> int:
     """
-    >>> compare('taylor', 'Lana')
+    >>> compare('Taylor', 'Lana')
     -1
     >>> compare('shark', 'sword')
     1
