@@ -8,6 +8,7 @@ def yell(tekst: str) -> str:
     Cringe?? CRINGE!!
 
     """
+    nieuwe_zin = ""
     for index in tekst:
         if index in "?!"
     
