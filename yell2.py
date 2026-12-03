@@ -1,6 +1,6 @@
 def yell(tekst: str) -> str:
     """
-    >>> yell('')
+    >>> yell('Can't shake it off of me!')
     'Can't shake it off of me!!'
     >>> yell('Who the hell put the muffins the freezer?')
     'Who the hell put the muffins the freezer??'
