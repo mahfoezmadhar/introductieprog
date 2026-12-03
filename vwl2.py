@@ -13,5 +13,5 @@ def remove_vowels(tekst: str) -> str:
     
 if __name__ == '__main__':
     tekst = input("")
-    print(nieuw)
+    print(remove_vowels(tekst))
             
