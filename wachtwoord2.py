@@ -39,7 +39,7 @@ def check_number(password: str) -> bool:
     True
     >>> password('hallo')
     False
-    >>> password('')
+    >>> password('mahfoez08')
     """
     for index in password:
         if index.isdigit:
