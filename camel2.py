@@ -19,4 +19,4 @@ def convert(tekst: str) -> str:
         
 if __name__ == '__main__':
     tekst = input("")
-    print(camel(tekst))
+    print(convert(tekst))
