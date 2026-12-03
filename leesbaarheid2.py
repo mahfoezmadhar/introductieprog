@@ -42,7 +42,7 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     letters = aantal_letters
     l = 100 * (letters / words)
     s = 100 * (sentences / words)
-    cli = 
+    CLI = 0.0588 * L - 0.296 * S - 15.8
     
 
 if __name__ == '__main__':
