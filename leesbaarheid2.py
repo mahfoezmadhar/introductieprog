@@ -43,4 +43,7 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     CLI = 0.0588 * L - 0.296 * S - 15.8
     return round(CLI)
     
+if __name__ == '__main__':
+    
+    
 
