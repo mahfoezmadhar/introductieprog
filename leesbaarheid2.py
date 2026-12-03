@@ -44,6 +44,15 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     return round(CLI)
     
 if __name__ == '__main__':
-    
+    if __name__ == "__main__":
+    text = input("Tekst: ")
+    grade = calculate_grade(text)
+
+    if grade < 1:
+        print("Below Grade 1")
+    elif grade >= 16:
+        print("Grade 16+")
+    else:
+        print(f"Grade {grade}")
     
 
