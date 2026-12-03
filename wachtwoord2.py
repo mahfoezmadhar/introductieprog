@@ -16,6 +16,8 @@ def check_length(password: str) -> bool:
 def check_letter(password: str) -> bool:
     """
     >>> password('Hallo')
+    True
+    >>> password('')
     """
     teller1 = 0
     teller2 = 0
