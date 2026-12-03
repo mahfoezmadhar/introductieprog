@@ -6,9 +6,7 @@ def yell(tekst: str) -> str:
     Who the hell put the muffins the freezer??
     >>> yell('Cringe? CRINGE!')
     Cringe?? CRINGE!!
-    
-    
-    
+
     """
     
     
