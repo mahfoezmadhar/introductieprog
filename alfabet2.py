@@ -4,9 +4,9 @@ def compare(word1: str, word2: str) -> int:
     -1
     >>> compare('shark', 'sword')
     1
-    compare('Daantje', 'Daan')
+    >>> compare('Daantje', 'Daan')
     -1
-    compare('amanda', 'Amanda')
+    >>> compare('amanda', 'Amanda')
     0
 
     """
