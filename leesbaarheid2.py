@@ -40,7 +40,7 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     words = aantal_woorden
     sentences = aantal_zinnen
     letters = aantal_letters
-    l = 
+    l = letters
 
 if __name__ == '__main__':
     <Hoofdprogramma>
