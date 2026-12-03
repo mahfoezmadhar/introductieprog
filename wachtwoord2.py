@@ -65,4 +65,4 @@ def check_password(password: str) -> bool:
 
 if __name__ == '__main__':
     input("Geef een wachtwoord: ")
-    
+    if 
