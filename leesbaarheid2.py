@@ -41,7 +41,7 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     sentences = aantal_zinnen
     letters = aantal_letters
     l = 100 * (letters / words)
-    s = 
+    s = 100 * ()
     
 
 if __name__ == '__main__':
