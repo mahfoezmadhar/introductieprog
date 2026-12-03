@@ -49,7 +49,7 @@ def check_number(password: str) -> bool:
 
 def check_password(password: str) -> bool:
     """
-    Controleer of aan alledrie de eisen is voldaan.
+    >>> 
     """
 
 if __name__ == '__main__':
