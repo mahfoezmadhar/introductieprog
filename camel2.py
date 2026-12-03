@@ -3,7 +3,8 @@ def camel(tekst: str) -> str:
     >>> camel('check')
     'check'
     >>> camel('convertInput')
-    ''
+    'convert_input'
+    >>> camel()
     
     """
     nieuwe_tekst = ""
