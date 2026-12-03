@@ -2,6 +2,7 @@ def camel(tekst: str) -> str:
     """
     >>> camel('check')
     
+    
     """
     nieuwe_tekst = ""
     for index in tekst:
