@@ -6,7 +6,8 @@ def compare(word1: str, word2: str) -> int:
     1
     compare('Daantje', 'Daan')
     -1
-    compare('amanda')
+    compare('amanda', 'Amanda')
+    0
 
     """
     i = 0
