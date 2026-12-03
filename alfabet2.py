@@ -4,6 +4,7 @@ def compare(word1: str, word2: str) -> int:
     -1
     >>> compare('shark', 'sword')
     1
+    
 
     """
     i = 0
