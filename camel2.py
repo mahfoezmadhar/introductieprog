@@ -4,7 +4,8 @@ def camel(tekst: str) -> str:
     'check'
     >>> camel('convertInput')
     'convert_input'
-    >>> camel('')
+    >>> camel('readFromFile')
+    
     
     """
     nieuwe_tekst = ""
