@@ -13,7 +13,7 @@ def yell(tekst: str) -> str:
         if index not in "?!":
             nieuwe_zin += index
         else:
-            nieuwe_zin +=
+            nieuwe_zin += 2 * index
     
     
     
