@@ -16,12 +16,12 @@ def calculate_grade(text: str) -> int:
 def coleman_liau(words: int, sentences: int, letters: int) -> int:
     """
     >>> coleman_liau(100, 5, 500)
-12
->>> coleman_liau(100, 10, 400)
-5
->>> coleman_liau(100, 20, 300)
--4
->>> coleman_liau(100, 2, 600)
+    12
+    >>> coleman_liau(100, 10, 400)
+    5
+    >>> coleman_liau(100, 20, 300)
+    -4
+    >>> coleman_liau(100, 2, 600)
 19
 >>> coleman_liau(8, 4, 29)
 -9
