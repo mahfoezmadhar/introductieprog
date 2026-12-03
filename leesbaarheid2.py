@@ -22,9 +22,9 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     >>> coleman_liau(100, 20, 300)
     -4
     >>> coleman_liau(100, 2, 600)
-19
->>> coleman_liau(8, 4, 29)
--9
+    19
+    >>> coleman_liau(8, 4, 29)
+    -9
     """
 
 if __name__ == '__main__':
