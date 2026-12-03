@@ -2,7 +2,7 @@ def camel(tekst: str) -> str:
     """
     >>> camel('check')
     'check'
-    >>> camel('')
+    >>> camel('convertInput')
     
     """
     nieuwe_tekst = ""
