@@ -14,4 +14,3 @@ def shout(tekst: str) -> str:
         nieuwe_tekst += index.upper()
     return nieuwe_tekst
     
-WHO THE HELL PUT THE MUFFINS THE FREEZER
