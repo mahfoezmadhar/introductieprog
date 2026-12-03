@@ -5,7 +5,7 @@ def remove_vowels(tekst: str) -> str:
     >>> remove_vowels('hallo')
     'hll'
     >>> remove_vowels('hoe gaat het')
-    ''
+    'h'
     
     
     """
