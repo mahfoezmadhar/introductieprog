@@ -17,7 +17,7 @@ def check_letter(password: str) -> bool:
     """
     >>> check_letter('Hallo')
     True
-    >>> password('geodemorgen')
+    >>> check_letter('geodemorgen')
     False
     >>> password('Hoi')
     True
