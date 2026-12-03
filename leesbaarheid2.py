@@ -22,7 +22,7 @@ def calculate_grade(text: str) -> int:
             aantal_zinnen += 1
         elif index in "!.?":
             aantal_zinnen += 1
-    return col
+    return coleman_liau(words, sentences, letters)
     
 
 def coleman_liau(words: int, sentences: int, letters: int) -> int:
