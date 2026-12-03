@@ -1,6 +1,6 @@
 def convert(tekst: str) -> str:
     """
-    >>> camel('check')
+    >>> convert('check')
     'check'
     >>> camel('convertInput')
     'convert_input'
