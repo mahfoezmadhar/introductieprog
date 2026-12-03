@@ -8,4 +8,5 @@ def remove_vowels(tekst: str) -> str:
     for index in tekst:
         if index not in "aeiou":
             nieuwe_zin += index
+    
             
