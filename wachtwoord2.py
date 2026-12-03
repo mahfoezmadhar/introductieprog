@@ -56,7 +56,7 @@ def check_password(password: str) -> bool:
     >>> password('nee')
     False
     """
-    if() 
+    if(
     check_length(password) == True and check_letter(password) == True
 
 if __name__ == '__main__':
