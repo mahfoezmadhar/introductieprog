@@ -14,6 +14,7 @@ def yell(tekst: str) -> str:
             nieuwe_zin += index
         else:
             nieuwe_zin += 2 * index
+    return nieuwe_zin
     
     
     
