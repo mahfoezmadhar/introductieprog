@@ -14,3 +14,6 @@ def shout(tekst: str) -> str:
         nieuwe_tekst += index.upper()
     return nieuwe_tekst
     
+if __name__ == '__main__':
+    tekst = input("")
+    print()
