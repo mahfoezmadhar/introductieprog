@@ -32,7 +32,7 @@ def check_letter(password: str) -> bool:
 
 def check_number(password: str) -> bool:
     """
-    password('')
+    password('hallo1')
     """
     for index in password:
         if index.isdigit:
