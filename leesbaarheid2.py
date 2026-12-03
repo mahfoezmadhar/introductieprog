@@ -23,7 +23,7 @@ def calculate_grade(text: str) -> int:
             letters += 1
         elif index in " ":
             words += 1
-        elif index in "!.?":
+        elif index in "!,.?":
             sentences += 1
     return letters
     
