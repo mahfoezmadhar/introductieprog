@@ -17,7 +17,7 @@ def calculate_grade(text: str) -> int:
     aantal_zinnen = 0
     for index in text:
         if index not in " ":
-            
+            aan
 
 def coleman_liau(words: int, sentences: int, letters: int) -> int:
     """
