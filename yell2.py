@@ -9,7 +9,7 @@ def yell(tekst: str) -> str:
 
     """
     for index in tekst:
-        if index in ""
+        if index in "?!"
     
     
     
