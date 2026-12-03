@@ -16,7 +16,7 @@ def calculate_grade(text: str) -> int:
     aantal_woorden = 1
     aantal_zinnen = 0
     for index in text:
-        if index not in " ":
+        if index not in "!., ":
             aantal_letters += 1
         elif index in " ":
             aantal_zinnen += 1
