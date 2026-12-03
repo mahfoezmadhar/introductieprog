@@ -23,11 +23,11 @@ def compare(word1: str, word2: str) -> int:
                 if word1[i] < word2[i]:
                     return 1
                 elif word1[i] == word2[i]:
-                i += 1 
-            elif word1[i] > word2[i]:
-                return -1 
-            else:
-                return -1
+                    i += 1 
+                elif word1[i] > word2[i]:
+                    return -1 
+                else:
+                    return -1
         
         
 
