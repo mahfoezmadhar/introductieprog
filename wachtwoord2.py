@@ -32,8 +32,7 @@ def check_letter(password: str) -> bool:
 
 def check_number(password: str) -> bool:
     """
-    Controleer of het wachtwoord een cijfer bevat.
-    Gebruik een loop om door password te lopen.
+    password('')
     """
     for index in password:
         if index.isdigit:
