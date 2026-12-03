@@ -24,7 +24,7 @@ def check_letter(password: str) -> bool:
     for index in password:
         if index.isupper():
             teller += 1 
-        if 
+        if index
 
 def check_number(password: str) -> bool:
     """
