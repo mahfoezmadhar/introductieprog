@@ -2,7 +2,7 @@ def check_length(password: str) -> bool:
     """
     >>> check_length('haiekslogvdvfdfrfre')
     True
-    >>> check_password('hallodfg')
+    >>> check_length('hallodfg')
     True
     >>> check_password('')
     False
