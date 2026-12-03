@@ -11,7 +11,8 @@ def compare(word1: str, word2: str) -> int:
         if word1[i] < word2[i]:
             return word1
         elif word1[i] = word2[i]:
-            i += 1
+            i += 1 
+        elif 
 
 if __name__ == '__main__':
     <Hoofdprogramma>
