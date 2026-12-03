@@ -38,7 +38,7 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     -9
     """
     L = 100 * (letters / words)
-    s = 100 * (sentences / words)
+    S = 100 * (sentences / words)
     CLI = 0.0588 * L - 0.296 * S - 15.8
     return CLI
     
