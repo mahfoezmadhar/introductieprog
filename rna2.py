@@ -5,7 +5,8 @@ def check_input(dna: str) -> bool:
     """
     for letter in dna:
         if letter.lower() not in "actg":
-            
+            return False
+    return True
 
 def transcribe_dna_to_rna(dna: str) -> str:
     """
