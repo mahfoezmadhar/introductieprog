@@ -4,7 +4,7 @@ def convert(tekst: str) -> str:
     'check'
     >>> convert('convertInput')
     'convert_input'
-    >>> camel('readFromFile')
+    >>> convert('readFromFile')
     'read_from_file'
     
     """
