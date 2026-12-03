@@ -1,6 +1,6 @@
 def yell(tekst: str) -> str:
     """
-    >>> yell()
+    >>> yell('Can't shake it off of me!')
     
     
     
