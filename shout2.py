@@ -6,7 +6,7 @@ def shout(tekst: str) -> str:
     >>> shout('hallo')
     'HALLO'
     >>> shout('mijn naam is mooi!')
-    ''
+    'MIJN NAAM IS MOOI!'
     
     """
     nieuwe_tekst = ""
