@@ -21,7 +21,8 @@ def transcribe_dna_to_rna(dna: str) -> str:
     check aanroepen).
     """
     rna = ""
-    for index in 
+    for index in dna:
+        if index i
 
 if __name__ == '__main__':
     dna = input("DNA: ")
