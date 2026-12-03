@@ -5,7 +5,7 @@ def yell(tekst: str) -> str:
     >>> yell('Who the hell put the muffins the freezer?')
     'Who the hell put the muffins the freezer??'
     >>> yell('Cringe? CRINGE!')
-    Cringe?? CRINGE!!
+    'Cringe?? CRINGE!!
 
     """
     nieuwe_zin = ""
