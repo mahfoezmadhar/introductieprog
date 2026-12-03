@@ -5,6 +5,7 @@ def check_length(password: str) -> bool:
     >>> check_password('hallo')
     False
     >>> check_password('')
+    False
     """
     if len(password) >= 8:
         return True
