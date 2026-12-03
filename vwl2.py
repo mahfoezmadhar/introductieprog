@@ -1,1 +1,2 @@
-def remove_vowels(tekst: str)
+def remove_vowels(tekst: str) -> str:
+    
