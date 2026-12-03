@@ -51,7 +51,7 @@ def check_password(password: str) -> bool:
     """
     >>> password('Mahfoez08')
     True
-    >>> password(Hdhfheihei82)
+    >>> password(Hdhfheihei82')
     """
 
 if __name__ == '__main__':
