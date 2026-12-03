@@ -1,6 +1,6 @@
 def remove_vowels(tekst: str) -> str:
     """
-    
+    remove_vowels('')
     
     
     """
