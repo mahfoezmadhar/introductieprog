@@ -1,2 +1,2 @@
 password = Hoeohdfeofiedejde
-print(len(wachtwoord))
+print(len(password))
