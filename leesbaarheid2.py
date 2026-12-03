@@ -46,5 +46,3 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     return CLI
     
 
-if __name__ == '__main__':
-    <Hoofdprogramma>
