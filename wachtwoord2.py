@@ -27,7 +27,8 @@ def check_letter(password: str) -> bool:
         if index.islower():
             teller2 += 1
         if teller1 > 0 and teller2 > 0:
-            return 
+            return True
+        
 
 def check_number(password: str) -> bool:
     """
