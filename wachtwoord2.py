@@ -35,7 +35,7 @@ def check_letter(password: str) -> bool:
 
 def check_number(password: str) -> bool:
     """
-    >>> password('hallo1')
+    >>> check('hallo1')
     True
     >>> password('hallo')
     False
