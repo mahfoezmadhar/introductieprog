@@ -2,7 +2,7 @@ def check_input(dna: str) -> bool:
     """
     >>> check_input('hallo')
     False
-    >>> check_input
+    >>> check_input('')
     
     """
     for letter in dna:
