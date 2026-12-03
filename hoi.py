@@ -1,1 +1,2 @@
-password = 
+password = Hoeohdfeofiedejde
+print(len(wachtwoord))
