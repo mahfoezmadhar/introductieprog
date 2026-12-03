@@ -19,6 +19,8 @@ def check_letter(password: str) -> bool:
     kleine letter bevat.
     Gebruik een loop om door password te lopen.
     """
+    teller1 = 0
+    teller2 = 0
     for index in password:
         if index.isupper():
             retu
