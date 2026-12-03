@@ -9,7 +9,7 @@ def check_length(password: str) -> bool:
     """
     if len(password) >= 8:
         return True
-        return False
+    return False
     
 
 def check_letter(password: str) -> bool:
