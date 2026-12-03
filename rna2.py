@@ -1,6 +1,6 @@
 def check_input(dna: str) -> bool:
     """
-    check_input('hallo')
+    >>> check_input('hallo')
     False
     
     """
