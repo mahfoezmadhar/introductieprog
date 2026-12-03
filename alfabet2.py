@@ -10,6 +10,8 @@ def compare(word1: str, word2: str) -> int:
     0
 
     """
+    word1 = word1.lower()
+    word2 = word2.lower()
     i = 0
     if word1 == word2:
         return 0
