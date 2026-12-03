@@ -3,6 +3,7 @@ def check_input(dna: str) -> bool:
     >>> check_input('hallo')
     False
     
+    
     """
     for letter in dna:
         if letter.lower() not in "actg":
