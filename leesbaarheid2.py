@@ -16,7 +16,7 @@ def calculate_grade(text: str) -> int:
     
     """
     letters = 0
-    words = 0
+    words = 1
     sentences = 0
     for index in text:
         if index not in "!., ":
