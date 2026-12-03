@@ -2,7 +2,7 @@ def shout(tekst: str) -> str:
     
     """
     >>> shout('Who the hell put the muffins the freezer?')
-    
+    'WHO THE HELL PUT THE MUFFINS THE FREEZER?'
     
     """
     nieuwe_tekst = ""
