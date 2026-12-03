@@ -7,10 +7,7 @@ def check_length(password: str) -> bool:
     >>> check_password('')
     False
     """
-    if len(password) >= 8:
-        return True
-    return False
-    
+    print(len(wachtwoord))
 
 def check_letter(password: str) -> bool:
     """
