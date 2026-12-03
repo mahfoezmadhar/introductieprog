@@ -56,7 +56,7 @@ def check_password(password: str) -> bool:
     >>> password('nee')
     False
     """
-    if check
+    if check_length(password)
 
 if __name__ == '__main__':
     <Hoofdprogramma mag maar één functie aanroepen>
