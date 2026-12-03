@@ -19,7 +19,7 @@ def check_letter(password: str) -> bool:
     kleine letter bevat.
     Gebruik een loop om door password te lopen.
     """
-    
+    for index in password
 
 def check_number(password: str) -> bool:
     """
