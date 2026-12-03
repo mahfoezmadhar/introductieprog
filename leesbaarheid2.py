@@ -38,7 +38,8 @@ def coleman_liau(words: int, sentences: int, letters: int) -> int:
     -9
     """
     words = aantal_woorden
-    sentences = aa
+    sentences = aantal_zinnen
+    
 
 if __name__ == '__main__':
     <Hoofdprogramma>
