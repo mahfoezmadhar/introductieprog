@@ -40,6 +40,7 @@ def check_number(password: str) -> bool:
     >>> password('hallo')
     False
     >>> password('mahfoez08')
+    True
     """
     for index in password:
         if index.isdigit:
