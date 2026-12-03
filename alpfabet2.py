@@ -20,6 +20,6 @@ if __name__ == '__main__':
     word1 = input("Woord 1: ")
     word2 = input("woord 2: ")
     if compare(word1, word2) == 1: 
-    print(f"{word1} first")
+        print(f"{word1} first")
     elif compare(word1, word2) == -1 
-    print(f"{word2} first")
+        print(f"{word2} first")
