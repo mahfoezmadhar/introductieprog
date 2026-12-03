@@ -17,7 +17,7 @@ def compare(word1: str, word2: str) -> int:
                 return -1 
             else:
                 return -1
-    else
+    else:
         
 
 if __name__ == '__main__':
