@@ -1,1 +1,12 @@
-def yell(tekst: str)
+def yell(tekst: str) -> str:
+    """
+    
+    
+    
+    
+    """
+    
+    
+    
+    
+    
