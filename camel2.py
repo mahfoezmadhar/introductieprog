@@ -5,7 +5,7 @@ def camel(tekst: str) -> str:
     >>> camel('convertInput')
     'convert_input'
     >>> camel('readFromFile')
-    read_from_file'
+    'read_from_file'
     
     """
     nieuwe_tekst = ""
