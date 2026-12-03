@@ -25,7 +25,7 @@ def calculate_grade(text: str) -> int:
             words += 1
         elif index in "!.?":
             sentences += 1
-    return sentences
+    return sente
     
 
 def coleman_liau(words: int, sentences: int, letters: int) -> int:
