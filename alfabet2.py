@@ -13,7 +13,7 @@ def compare(word1: str, word2: str) -> int:
     i = 0
     if word1 == word2:
         return 0
-    if len(word1).lower >= len(word2):
+    if len(word1).lower() >= len(word2):
         if len(word1) < len(word2):
             return 1
         while i < len(word2) and i < len(word2):
