@@ -24,7 +24,7 @@ def transcribe_dna_to_rna(dna: str) -> str:
     for index in dna:
         if indexlower() == 'a':
             rna += U
-        elif inde
+        elif indexlower
 
 if __name__ == '__main__':
     dna = input("DNA: ")
