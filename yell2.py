@@ -11,6 +11,8 @@ def yell(tekst: str) -> str:
     nieuwe_zin = ""
     for index in tekst:
         if index not in "?!":
+            nieuwe_zin += index
+        else:
             
     
     
