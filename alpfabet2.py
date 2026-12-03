@@ -8,7 +8,7 @@ def compare(word1: str, word2: str) -> int:
     """
     i = 0
     if len(word1) >= len(word2):
-        while i <= len(word2) and i <= len(word2):
+        while i < len(word2) and i < len(word2):
             if word1[i] < word2[i]:
                 return 1
             elif word1[i] == word2[i]:
