@@ -4,6 +4,7 @@ def check_input(dna: str) -> bool:
     False
     >>> check_input('ATGCTGA')
     True
+    >>> check_input('')
     
     """
     for letter in dna:
