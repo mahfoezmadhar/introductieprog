@@ -21,7 +21,7 @@ def calculate_grade(text: str) -> int:
         elif index in " ":
             aantal_zinnen += 1
         elif index in "!.?":
-            
+            aant
 
 def coleman_liau(words: int, sentences: int, letters: int) -> int:
     """
