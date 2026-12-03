@@ -7,6 +7,7 @@ def remove_vowels(tekst: str) -> str:
     >>> remove_vowels('hoe gaat het')
     
     
+    
     """
     nieuwe_zin = ""
     for index in tekst:
