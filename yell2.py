@@ -8,7 +8,7 @@ def yell(tekst: str) -> str:
     Cringe?? CRINGE!!
 
     """
-    
+    for index in 
     
     
     
