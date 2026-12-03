@@ -8,7 +8,7 @@ def camel(tekst: str) -> str:
         if index.islower():
             nieuwe_tekst += index
         elif index.isupper():
-            nieuwe_tekst += 
+            nieuwe_tekst += '_'
         
         
 if __name__ == '__main__':
