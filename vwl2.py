@@ -4,4 +4,5 @@ def remove_vowels(tekst: str) -> str:
     
     
     """
-    
+    nieuwe_zin = ""
+    for index in tekst
