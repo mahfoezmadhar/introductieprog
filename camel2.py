@@ -1,1 +1,6 @@
-def camel(tekst: str)
+def camel(tekst: str) -> str:
+    """
+    
+    
+    """
+    
