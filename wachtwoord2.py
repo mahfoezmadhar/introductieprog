@@ -49,7 +49,7 @@ def check_number(password: str) -> bool:
 
 def check_password(password: str) -> bool:
     """
-    >>> 
+    >>> password('Mahfoez08')
     """
 
 if __name__ == '__main__':
