@@ -12,7 +12,7 @@ def compare(word1: str, word2: str) -> int:
             return word1
         elif word1[i] = word2[i]:
             i += 1 
-        elif 
+        elif word1[i] 
 
 if __name__ == '__main__':
     <Hoofdprogramma>
