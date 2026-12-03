@@ -7,7 +7,7 @@ def compare(word1: str, word2: str) -> int:
 
     """
     i = 0
-    while i <= 
+    while i <= word1
 
 if __name__ == '__main__':
     <Hoofdprogramma>
