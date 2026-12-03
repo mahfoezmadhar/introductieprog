@@ -53,7 +53,7 @@ def check_password(password: str) -> bool:
     True
     >>> check_password('Hdhfheihei82')
     True
-    >>> password('nee')
+    >>> check_password('nee')
     False
     """
     if(
