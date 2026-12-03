@@ -17,7 +17,8 @@ def transcribe_dna_to_rna(dna: str) -> str:
     """
     >>> transcribe_dna_to_rna('ATGC')
     UACG
-    >>> transcribe_dna_to_rna('')
+    >>> transcribe_dna_to_rna('atGcAgtAttGCA')
+    
     """
     rna = ""
     for index in dna:
