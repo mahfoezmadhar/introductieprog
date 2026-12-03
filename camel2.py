@@ -13,7 +13,7 @@ def camel(tekst: str) -> str:
         if index.islower():
             nieuwe_tekst += index
         elif index.isupper():
-            nieuwe_tekst += '_' + index
+            nieuwe_tekst += '_' + index.lower()
     return nieuwe_tekst
         
         
