@@ -15,7 +15,7 @@ def chunk(lst: list[int], n: int) -> list[int]:
         nieuwe_lijsten.append(index)
         teller += 1
         if teller == n:
-            nieuwe_lijstelementen.append(index)
+            nieuwe_lijsten.append(index)
             
             teller = 0
     return nieuwe_lijst
