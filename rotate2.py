@@ -9,6 +9,6 @@ def rotate(lst: list[object]) -> None:
     lst.append(lst[0])
     for index in range(len(lst)):
         lst[index] = lst[index + 1]
-    lst.remove()
+    lst.remove(lst[-1])
        
         
