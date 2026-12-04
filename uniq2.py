@@ -5,5 +5,6 @@ def uniq(lst: list[object]) -> list[object]:
     
     """
     
-    teller = 1
+    teller = 0
+    for index in 
     
