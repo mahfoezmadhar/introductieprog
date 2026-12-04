@@ -4,4 +4,4 @@ def rotate(lst: list[object]) -> None:
     
     """
     
-    for index in 
+    for index in range
