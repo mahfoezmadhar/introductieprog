@@ -26,7 +26,8 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
         else:
             if lst1[i] not in nieuwe_lijst:
                 nieuwe_lijst.append(lst1[i])
-            elif nieuwe_lijst.append(lst2[j])
+            elif lst2[i] not in nieuwe_lijst:
+                nieuwe_lijst.append(lst2[j])
             i += 1 
             j += 1 
             
