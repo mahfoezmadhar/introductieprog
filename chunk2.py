@@ -1,4 +1,4 @@
-def chunk(lst: list[int], n: ) -> list[int]:
+def chunk(lst: list[int], n: int) -> list[int]:
     """
     
     
