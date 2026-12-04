@@ -8,7 +8,8 @@ def rotate(lst: list[object]) -> None:
     """
     
     for index in range(1, len(lst) - 1):
-        lst[index] = lst[index + 1]
+        if index != -1:
+            lst[index] = lst[index + 1]
     
        
         
