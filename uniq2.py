@@ -1,1 +1,1 @@
-def uniq(lst: list[object]) -> obje
+def uniq(lst: list[object]) -> object
