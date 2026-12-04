@@ -6,4 +6,4 @@ def compact(lst: list[object]) -> list[object]:
     
     nieuwe_lijst = []
     for index in lst:
-        if 
+        if index
