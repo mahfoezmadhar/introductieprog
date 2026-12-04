@@ -3,5 +3,5 @@ def chunk(lst: list[int], n: int) -> list[int]:
     
     
     """
-    for index in range()
+    for index in 
     
