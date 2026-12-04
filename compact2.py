@@ -12,8 +12,6 @@ def compact(lst: list[object]) -> list[object]:
     ['hallo', ' ', '0']
     >>> compact([-2, 0, -1, 0.0, 2.5])
     [-2, -1, 2.5]
-        
-    
     """
     
     nieuwe_lijst = []
