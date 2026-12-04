@@ -8,7 +8,7 @@ def chunk(lst: list[int], n: int) -> list[int]:
     [[1, 2, 3], [4, 5]]
     
     """
-    teller = 0
+    teller = 1
     nieuwe_lijst = []
     nieuwe_lijsten = []
     for index in lst:
