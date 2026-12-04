@@ -10,7 +10,7 @@ def chunk(lst: list[int], n: int) -> list[int]:
     """
     teller = 0
     nieuwe_lijst = []
-    nieuwe_lijsten
+    nieuwe_lijsten = []
     for index in lst:
         nieuwe_lijsten.append(index)
         teller += 1
