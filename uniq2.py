@@ -10,5 +10,6 @@ def uniq(lst: list[object]) -> list[object]:
     for index in lst:
         if index not in nieuwe_lijst:
             nieuwe_lijst.append(index)
+    
         
     
