@@ -1,1 +1,1 @@
-  def rotate(lst: list[object]) -> None:
+def rotate(lst: list[object]) -> None:
