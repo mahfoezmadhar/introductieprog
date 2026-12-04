@@ -10,7 +10,7 @@ def rotate(lst: list[object]) -> None:
     for index in range(len(lst)):
         if index == 0:
             lst[len(lst) - 1] = lst[0]
-        else:
+        if index != 0
             lst[index - 1] = lst[index]
         
         
