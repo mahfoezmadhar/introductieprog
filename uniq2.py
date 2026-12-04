@@ -4,7 +4,7 @@ def uniq(lst: list[object]) -> list[object]:
     [1, 3, 4, 'a']
     >>> uniq([])
     []
-    >>> uniq([])
+    >>> uniq(['a', 'b', ])
     
     
     """
