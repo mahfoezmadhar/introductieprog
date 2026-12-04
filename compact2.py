@@ -1,1 +1,1 @@
-def compact(lst: lst[object]) -> list
+def compact(lst: list[object]) -> list[object]
