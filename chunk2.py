@@ -9,7 +9,7 @@ def chunk(lst: list[int], n: int) -> list[int]:
         nieuwe_lijst.append(index)
         teller += 1
     if teller > n:
-        
+        lst
         
         
         
