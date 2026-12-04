@@ -2,7 +2,9 @@ def uniq(lst: list[object]) -> list[object]:
     """
     >>> uniq([1, 3, 4, 3, 'a', 'a'])
     [1, 3, 4, 'a']
-    >>> uniq
+    >>> uniq([])
+    []
+    >>> uniq([])
     
     
     """
