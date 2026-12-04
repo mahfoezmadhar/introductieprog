@@ -6,7 +6,6 @@ def rotate(lst: list[object]) -> None:
     [2, 3, 1]
     
     """
-    lst[len(lst) - 1] = lst[0]
     for index in range(len(lst) - 1, 0):
         lst[index] = lst[index + 1]
     lst[len(lst) - 1] = lst[0]
