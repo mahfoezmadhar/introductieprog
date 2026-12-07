@@ -10,7 +10,7 @@ def contig(lst: list[int]) -> list[list[int]]:
     >>> contig([])
     []
     """
-    nieuwe_lijst[]
+    nieuwe_lijst = []
     tijdelijk = []
     
     tijdelijk.append(lst[0])
