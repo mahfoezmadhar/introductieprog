@@ -32,7 +32,7 @@ def print_banner(lst: list[str]) -> None:
         print('#')
     for woord in lst:
         print(woord)
-    for index in range(longest_word_from_list(lst)):
+    for index in range(x):
         print('#')
     
     
