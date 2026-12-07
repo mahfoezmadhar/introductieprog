@@ -37,6 +37,7 @@ def print_banner(lst: list[str]) -> None:
         print('#', end = '')
     
     
+    
 def string_to_list(zin: str) -> list[str]:
     """
     >>> string_to_list("Margherita Tutta la Vita")
