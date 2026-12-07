@@ -18,7 +18,7 @@ def contig(lst: list[int]) -> list[list[int]]:
     else:
         return []
     
-    for index in range(1, len(lst)):
+    for index in range(len(lst)):
         if lst[index] - lst[index - 1] == 1:
             tijdelijk.append(lst[index])
         else:
