@@ -37,3 +37,4 @@ def string_to_list(woord: str) -> list[str]:
     ['Hoi']
     
     """
+    for index in woord
