@@ -33,7 +33,7 @@ def print_banner(lst: list[str]) -> None:
     for woord in lst:
         print(woord)
     for index in range(len(x)):
-        print('#',)
+        print('#' * len)
     
     
 def string_to_list(zin: str) -> list[str]:
