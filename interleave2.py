@@ -40,7 +40,8 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
                 nieuwe_lijst.append(lst1[index])
                 nieuwe_lijst.append(lst2[index])
         else:
-            for index in range(len(lst1))
+            for index in range(len(lst1)):
+                
             
             
             
