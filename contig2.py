@@ -19,4 +19,4 @@ def contig(lst: list[int]) -> list[list[int]]:
             tijdelijk.append(lst[index])
         else:
             nieuwe_lijst.append(tijdelijk)
-    
+    return nieuwe_lijst
