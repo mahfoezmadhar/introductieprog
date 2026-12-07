@@ -1,0 +1,61 @@
+def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[object]:
+    """
+    >>> interleave([1, 2, 3], [4, 5, 6], True)
+    [1, 4, 2, 5, 3, 6]
+    >>> interleave([1, 2, 3], [4, 5, 6], False)
+    [1, 4, 2, 5, 3, 6]
+    >>> interleave([0, 1], [0, 1], False)
+    [0, 0, 1, 1]
+    >>> interleave([1, 2, 3, 4], [5, 6], False)
+    [1, 5, 2, 6]
+    >>> interleave([1, 2], [3, 4, 5, 6], True)
+    [1, 3, 2, 4, 5, 6]
+    >>> interleave([1, 2], [3, 4, 5, 6], False)
+    [1, 3, 2, 4]
+    
+    """
+    nieuwe_lijst = []
+    
+    if len(lst1) > len(lst2):
+        if keep:
+            for index in range(len(lst2)):
+                nieuwe_lijst.append(lst1[index])
+                nieuwe_lijst.append(lst2[index])
+            for index in range(len(lst2), len(lst1)):
+                nieuwe_lijst.append(lst1[index])
+        else:
+            for cijfer in range(len(lst2)):
+                nieuwe_lijst.append(lst1[cijfer])
+                nieuwe_lijst.append(lst2[cijfer])
+    
+    if len(lst1) == len(lst2):
+        if keep:
+            for index in range(len(lst1)):
+                nieuwe_lijst.append(lst1[index])
+                nieuwe_lijst.append(lst2[index])
+        else:
+            for cijfer in range(len(lst2)):
+                nieuwe_lijst.append(lst1[cijfer])
+                nieuwe_lijst.append(lst2[cijfer])
+    
+    if len(lst1) < len(lst2):
+        if keep:
+            for index in range(len(lst1)):
+                nieuwe_lijst.append(lst1[index])
+                nieuwe_lijst.append(lst2[index])
+            for index in range(len(lst1), len(lst2)):
+                nieuwe_lijst.append(lst2[index])
+        else:
+            for cijfer in range(len(lst1)):
+                nieuwe_lijst.append(lst1[cijfer])
+                nieuwe_lijst.append(lst2[cijfer])
+                
+    return nieuwe_lijst
+            
+
+            
+            
+            
+        
+    
+    
