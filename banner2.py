@@ -25,16 +25,9 @@ def print_banner(lst: list[str]) -> None:
     
 def string_to_list(woord: str) -> list[str]:
     """
-    >>> print_banner(["Margherita", "Tutta", "la", "Vita"])
-    ##########
-    Margherita
-    Tutta
-    la
-    Vita
-    ##########
-    >>> print_banner(["Hoi"])
-    ###
-    Hoi
-    ###
+    >>> string_to_list("Margherita Tutta la Vita")
+    ['Margherita', 'Tutta', 'la', 'Vita']
+    >>> string_to_list("Hoi")
+    ['Hoi']
     
     """
