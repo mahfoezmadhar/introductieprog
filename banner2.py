@@ -59,5 +59,5 @@ def string_to_list(zin: str) -> list[str]:
     
 if __name__ == '__main__':
     zin = input("")
-    print(print_banner(string_to_list()))
+    print(print_banner(string_to_list(zin)))
         
