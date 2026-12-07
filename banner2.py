@@ -14,4 +14,4 @@ def print_banner(lst: list[str]) -> None:
     """
     
     
-def string_to_list(woord: )
+def string_to_list(woord: str)
