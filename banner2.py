@@ -31,7 +31,7 @@ def print_banner(lst: list[str]) -> None:
         print('#')
     for woord in lst:
         print(woord)
-    
+    for 
     
     
 def string_to_list(zin: str) -> list[str]:
