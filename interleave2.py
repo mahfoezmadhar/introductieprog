@@ -53,9 +53,6 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
                 nieuwe_lijst.append(lst1[cijfer])
                 nieuwe_lijst.append(lst2[cijfer])
                 
-            
-            
-            
     return nieuwe_lijst
             
 
