@@ -27,7 +27,8 @@ def print_banner(lst: list[str]) -> None:
     Hoi
     ###
     """
-    for index in range(longest_word_from_list(lst))
+    for index in range(longest_word_from_list(lst)):
+        
     
     
 def string_to_list(zin: str) -> list[str]:
