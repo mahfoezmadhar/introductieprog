@@ -24,5 +24,5 @@ def contig(lst: list[int]) -> list[list[int]]:
                 tijdelijk.append(lst[index])
             elif lst[index] - lst[index - 1] != 1:
                 nieuwe_lijst.append(tijdelijk)
-                
+                tijdelijk = []
     return nieuwe_lijst
