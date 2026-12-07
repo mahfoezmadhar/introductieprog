@@ -1,1 +1,1 @@
-def contig(lst: list[int])
+def contig(lst: list[int]) -> list
