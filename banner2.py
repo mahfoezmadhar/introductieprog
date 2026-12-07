@@ -57,5 +57,5 @@ def string_to_list(zin: str) -> list[str]:
     
     return nieuwe_lijst
     
-    
+if __name__ == '__main__':
         
