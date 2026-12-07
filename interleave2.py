@@ -24,7 +24,7 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
                 nieuwe_lijst.append(lst2[j])
                 i += 1 
                 j += 1 
-            for index in range()
+            for index in range(len(lst2))
             
 
             
