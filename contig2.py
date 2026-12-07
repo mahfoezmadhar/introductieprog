@@ -15,4 +15,4 @@ def contig(lst: list[int]) -> list[list[int]]:
     
     tijdelijk.append(lst[0])
     for index in range(1, len(lst)):
-        if
+        if lst[index]
