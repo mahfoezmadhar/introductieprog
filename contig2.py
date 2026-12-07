@@ -11,4 +11,4 @@ def contig(lst: list[int]) -> list[list[int]]:
     []
     """
     
-    for index in
+    for index in range(lst)
