@@ -9,7 +9,7 @@ def longest_word_from_list(lst: list[str]) -> str:
     langste_woord = ""
     for woord in lst:
         if len(woord) > len(langste_woord):
-            
+            langste_woord = woord
     
 def print_banner(lst: list[str]) -> None:
     
