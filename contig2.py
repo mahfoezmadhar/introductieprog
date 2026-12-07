@@ -1,4 +1,5 @@
 def contig(lst: list[int]) -> list[list[int]]:
+    
     """
     >>> contig([1, 2, 3, 5, 6, 9])
     [[1, 2, 3], [5, 6], [9]]
