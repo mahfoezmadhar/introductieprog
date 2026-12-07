@@ -27,7 +27,7 @@ def print_banner(lst: list[str]) -> None:
     Hoi
     ###
     """
-    for index in range(len)
+    for index in range()
     
     
 def string_to_list(zin: str) -> list[str]:
