@@ -56,4 +56,6 @@ def string_to_list(zin: str) -> list[str]:
     nieuwe_lijst.append(nieuw_woord)
     
     return nieuwe_lijst
+    
+    
         
