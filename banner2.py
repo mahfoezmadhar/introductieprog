@@ -37,5 +37,6 @@ def string_to_list(zin: str) -> list[str]:
     ['Hoi']
     
     """
+    
     for letter in zin:
         
