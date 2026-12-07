@@ -14,8 +14,6 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
     [1, 3, 2, 4]
     
     """
-    i = 0
-    j = 0 
     nieuwe_lijst = []
     
     if len(lst1) > len(lst2):
