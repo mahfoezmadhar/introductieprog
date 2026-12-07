@@ -29,7 +29,8 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
         else:
             for cijfer in range(len(lst2)):
                 if lst1[cijfer] not in nieuwe_lijst:
-                    
+                    nieuwe_lijst.append(lst1[cijfer])
+                elif lst2[cijfer]
             
 
             
