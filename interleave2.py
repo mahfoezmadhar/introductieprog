@@ -28,7 +28,7 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
                 nieuwe_lijst.append(lst1[index])
         else:
             for cijfer in range(len(lst2)):
-                if 
+                if lst1[cijfer]
             
 
             
