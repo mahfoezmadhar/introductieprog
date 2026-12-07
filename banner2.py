@@ -43,5 +43,6 @@ def string_to_list(zin: str) -> list[str]:
         if letter not in " ":
             nieuw_woord += letter
         else:
-            
+            nieuwe_lijst.append(nieuw_woord)
+            nieuw_woord = ""
         
