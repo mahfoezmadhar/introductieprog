@@ -48,6 +48,20 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
         
 
     if len(lst1) < len(lst2):
+                if keep:
+            while i < len(lst2) and j < len(lst2):
+                nieuwe_lijst.append(lst1[i])
+                nieuwe_lijst.append(lst2[j])
+                i += 1 
+                j += 1 
+            for index in range(len(lst2), len(lst1)):
+                nieuwe_lijst.append(lst1[index])
+        else:
+            for cijfer in range(len(lst2)):
+                if lst1[cijfer] not in nieuwe_lijst:
+                    nieuwe_lijst.append(lst1[cijfer])
+                if lst2[cijfer] not in nieuwe_lijst:
+                    nieuwe_lijst.append(lst2[cijfer])
                 
             
             
