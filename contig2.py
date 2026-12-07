@@ -17,4 +17,4 @@ def contig(lst: list[int]) -> list[list[int]]:
     for index in range(1, len(lst)):
         if lst[index] - lst[index - 1] == 1:
             tijdelijk.append(lst[index])
-        elif 
+        el
