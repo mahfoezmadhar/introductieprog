@@ -15,11 +15,17 @@ def longest_word_from_list(lst: list[str]) -> str:
 def print_banner(lst: list[str]) -> None:
     
     """
-    >>> longest_word_from_list(["la", "Margherita", "Vita"])
-    'Margherita'
-    >>> longest_word_from_list(["kat"])
-    'kat'
-    
+    >>> print_banner(["Margherita", "Tutta", "la", "Vita"])
+    ##########
+    Margherita
+    Tutta
+    la
+    Vita
+    ##########
+    >>> print_banner(["Hoi"])
+    ###
+    Hoi
+    ###
     """
     
     
