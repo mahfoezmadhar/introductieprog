@@ -29,7 +29,7 @@ def print_banner(lst: list[str]) -> None:
     """
     
     
-def string_to_list(woord: str) -> list[str]:
+def string_to_list(: str) -> list[str]:
     """
     >>> string_to_list("Margherita Tutta la Vita")
     ['Margherita', 'Tutta', 'la', 'Vita']
