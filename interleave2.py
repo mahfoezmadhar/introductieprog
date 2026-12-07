@@ -37,8 +37,6 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
             for cijfer in range(len(lst2)):
                 nieuwe_lijst.append(lst1[cijfer])
                 nieuwe_lijst.append(lst2[cijfer])
-        
-
     if len(lst1) < len(lst2):
         if keep:
             for index in range(len(lst1)):
