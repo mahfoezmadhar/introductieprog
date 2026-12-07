@@ -37,6 +37,7 @@ def string_to_list(zin: str) -> list[str]:
     ['Hoi']
     
     """
-    nieuw_woord = 
+    nieuw_woord = ""
+    nieuwe_lijst = []
     for letter in zin:
         
