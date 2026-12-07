@@ -6,7 +6,7 @@ def longest_word_from_list(lst: list[str]) -> str:
     >>> string_to_list("Hoi")
     ['Hoi']
     """
-    
+    langste_woord = 
     
 def print_banner(lst: list[str]) -> None:
     
