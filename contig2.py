@@ -13,6 +13,6 @@ def contig(lst: list[int]) -> list[list[int]]:
     nieuwe_lijst[]
     tijdelijk = []
     
-    tijdelijk
+    tijdelijk.append()
     for index in range(1, len(lst)):
         if
