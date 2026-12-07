@@ -20,8 +20,8 @@ def contig(lst: list[int]) -> list[list[int]]:
     
     for index in range(len(lst)):
         if index != 0:
-        if lst[index] - lst[index - 1] == 1:
-            tijdelijk.append(lst[index])
+            if lst[index] - lst[index - 1] == 1:
+                tijdelijk.append(lst[index])
         else:
             nieuwe_lijst.append(tijdelijk)
     return nieuwe_lijst
