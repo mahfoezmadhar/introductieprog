@@ -12,4 +12,4 @@ def contig(lst: list[int]) -> list[list[int]]:
     """
     
     for index in range(lst):
-        
+        if 
