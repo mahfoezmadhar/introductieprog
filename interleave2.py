@@ -4,7 +4,7 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
     [1, 4, 2, 5, 3, 6]
     >>> interleave([1, 2, 3], [4, 5, 6], False)
     [1, 4, 2, 5, 3, 6]
-    >>> interleave([0, 1], [0, 6], True)
+    >>> interleave([0, 1], [0, 1], False)
     [1, 5, 2, 6, 3, 4]
     >>> interleave([1, 2, 3, 4], [5, 6], False)
     [1, 5, 2, 6]
