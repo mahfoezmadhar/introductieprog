@@ -51,7 +51,7 @@ def string_to_list(zin: str) -> list[str]:
         else:
             nieuwe_lijst.append(nieuw_woord)
             nieuw_woord = ""
-        
+    nie
     
     return nieuwe_lijst
         
