@@ -10,6 +10,7 @@ def contig(lst: list[int]) -> list[list[int]]:
     >>> contig([])
     []
     """
+    nieuwe_lijst[]
     
     for index in range(lst):
         if 
