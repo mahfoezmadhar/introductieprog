@@ -23,8 +23,7 @@ def compute_letter_score(letter: str) -> int:
     10
     """
     alfabet = "abcdefghijklmnopqrstuvwxyz"
-    for letter.lower() in alfabet:
-        for letter.lower() in POINTS:
+    if letter.lower() 
             
 
 if __name__ == '__main__':
