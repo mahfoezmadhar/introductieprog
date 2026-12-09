@@ -14,5 +14,6 @@ def selection_sort(l: list[int]) -> list[int]:
     laagste_getal = ''
     for pos in range(len(l)):
         for index in range(pos + 1, len(l)):
-            if l[index] < l[pos]
+            if l[index] < l[pos]:
+                
             
