@@ -32,7 +32,7 @@ def compute_letter_score(letter: str) -> int:
             return POINTS[index]
             
 if __name__ == '__main__':
-        word = input("speler 1: ")
+    word = input("speler 1: ")
     speler1 = compute_score(word)
     word = input("speler 2: ")
     speler2 = compute_score(word)
