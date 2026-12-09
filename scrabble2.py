@@ -32,6 +32,15 @@ def compute_letter_score(letter: str) -> int:
             return POINTS[index]
             
 if __name__ == '__main__':
-    
+        word = input("speler 1: ")
+    speler1 = compute_score(word)
+    word = input("speler 2: ")
+    speler2 = compute_score(word)
+    if speler1 > speler2:
+        print("Speler 1 wint!")
+    elif speler2 > speler1:
+        print("Speler 2 wint!")
+    else:
+        print("Gelijkspel!")
             
 
