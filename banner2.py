@@ -38,7 +38,7 @@ def string_to_list(zin: str) -> none:
     """
     >>> string_to_list("Margherita Tutta la Vita")
     ['Margherita', 'Tutta', 'la', 'Vita']
-    >>> string_to_list("Hoi")
+    >>> string_to_list()
     ['Hoi']
     
     """
