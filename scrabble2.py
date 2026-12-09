@@ -10,6 +10,7 @@ def compute_score(word: str) -> int:
     >>> compute_score("pizza")
     25
     """
+    totaal = 0
     for letter in word:
         totaal compute_letter_score(letter)
 
