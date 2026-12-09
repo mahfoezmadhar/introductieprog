@@ -34,7 +34,7 @@ def print_banner(nieuwe_lijst: list[str]) -> None:
     print('#' * len(x))
     
     
-def string_to_list(zin: object) -> none:
+def string_to_list(zin: ) -> none:
     """
     >>> string_to_list("Margherita Tutta la Vita")
     ['Margherita', 'Tutta', 'la', 'Vita']
