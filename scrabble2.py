@@ -30,5 +30,3 @@ def compute_letter_score(letter: str) -> int:
             return POINTS[index]
             
 
-if __name__ == '__main__':
-    <Hoofdprogramma>
