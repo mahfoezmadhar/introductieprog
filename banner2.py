@@ -27,7 +27,7 @@ def print_banner(nieuwe_lijst: list[str]) -> None:
     Hoi
     ###
     """
-    x = longest_word_from_list(lst)
+    x = longest_word_from_list(nieu)
     print('#' * len(x))
     for woord in lst:
         print(woord)
