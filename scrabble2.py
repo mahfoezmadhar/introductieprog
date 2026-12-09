@@ -29,7 +29,7 @@ def compute_letter_score(letter: str) -> int:
     alfabet = "abcdefghijklmnopqrstuvwxyz"
     for index in range(len(alfabet)):
         if letter.lower() == alfabet[index]:
-            getal POINTS[index]
+            getal =  POINTS[index]
             
 if __name__ == '__main__':
     word = input("speler 1: ")
