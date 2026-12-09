@@ -5,6 +5,8 @@ def merge_lists(lst1: list[int], lst2: list[int]) -> list[int]:
     
     """
     nieuwe_lijst = []
+    i = 0
+    j = 0
     while i < lst1 and j < lst2:
         if lst[i] > lst2[j]
         
