@@ -25,7 +25,7 @@ def compute_letter_score(letter: str) -> int:
     10
     """
     alfabet = "abcdefghijklmnopqrstuvwxyz"
-    for index in range(len(alfabet:
+    for index in range(len(alfabet)):
         if letter == index:
             return POINTS[index]
             
