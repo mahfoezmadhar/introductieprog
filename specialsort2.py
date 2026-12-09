@@ -8,7 +8,7 @@ def special_sort(l: list[int]) -> list[int]:
     [1, 1, 2, 3, 3]
     >>> special_sort([0, -2, 5, -4])
     [-4, -2, 0, 5]
-    >>> selection_sort([7])
+    >>> s[special_sort]([7])
     [7]
     """
     for pos in range(len(l)):
