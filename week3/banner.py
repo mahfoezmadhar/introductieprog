@@ -3,7 +3,7 @@ def string_to_list(s: str) -> none:
     >>> string_to_list("Margherita Tutta la Vita")
     ['Margherita', 'Tutta', 'la', 'Vita']
     >>> string_to_list("Hoi")
-    ['']
+    []
     
     """
     nieuwe_lijst = []
