@@ -7,7 +7,7 @@ def longest_word_from_list(nieuwe_lijst: list[str]) -> str:
     'kat'
     """
     langste_woord = ""
-    for woord in lst:
+    for woord in nieuwe_lijst:
         if len(woord) > len(langste_woord):
             langste_woord = woord
     return langste_woord
