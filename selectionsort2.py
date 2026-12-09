@@ -11,6 +11,7 @@ def selection_sort(l: list[int]) -> list[int]:
     >>> selection_sort([7])
     [7]
     """
+    laagste_getal = 
     for pos in range(len(l)):
         for index in range(pos + 1, len(l)):
             
