@@ -1,1 +1,1 @@
-def merge_lists(lst1)
+def merge_lists(lst1: list[int])
