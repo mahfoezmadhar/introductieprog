@@ -29,12 +29,12 @@ def print_banner(nieuwe_lijst: list[str]) -> None:
     """
     x = longest_word_from_list(nieuwe_lijst)
     print('#' * len(x))
-    for woord in lst:
+    for woord in nieuwe_lijst:
         print(woord)
     print('#' * len(x))
     
     
-def string_to_list(zin: str) -> list[str]:
+def string_to_list(zin: str) -> None:
     """
     >>> string_to_list("Margherita Tutta la Vita")
     ['Margherita', 'Tutta', 'la', 'Vita']
