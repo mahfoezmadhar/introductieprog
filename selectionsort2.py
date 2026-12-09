@@ -15,3 +15,4 @@ def selection_sort(l: list[int]) -> list[int]:
     for pos in range(len(l)):
         for index in range(pos + 1, len(l)):
             
+            
