@@ -7,4 +7,5 @@ def merge_lists(lst1: list[int], lst2: list[int]) -> list[int]:
     nieuwe_lijst = []
     while i < lst1 and j < lst2:
         
+        
     
