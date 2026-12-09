@@ -20,7 +20,6 @@ def merge_lists(lst1: list[int], lst2: list[int]) -> list[int]:
             i += 1 
         while j < len(lst2):
             nieuwe_lijst.append(lst2[j])
-        if j < len(lst1)
         if lst1 < lst2:
             for index in range(len(lst1), len(lst2)):
                 nieuwe_lijst.append(lst2[index])
