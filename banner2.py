@@ -42,7 +42,6 @@ def string_to_list(zin: str) -> none:
     []
     
     """
-    print(nieuwe_lijst)
     nieuw_woord = ""
     nieuwe_lijst = []
     for letter in zin:
@@ -56,6 +55,10 @@ def string_to_list(zin: str) -> none:
     nieuwe_lijst.append(nieuw_woord)
     
     return nieuwe_lijst
+    
+if __name__ == '__main__':
+    zin = input()
+    print_banner(string_to_list(zin))
     
 
         
