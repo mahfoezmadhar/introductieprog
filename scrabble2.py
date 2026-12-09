@@ -26,6 +26,7 @@ def compute_letter_score(letter: str) -> int:
     >>> compute_letter_score("Z")
     10
     """
+    getal = 0
     alfabet = "abcdefghijklmnopqrstuvwxyz"
     for index in range(len(alfabet)):
         if letter.lower() == alfabet[index]:
