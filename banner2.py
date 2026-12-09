@@ -42,7 +42,7 @@ def string_to_list(zin: str) -> none:
     []
     
     """
-    
+    print(nieuwe_lijst)
     nieuw_woord = ""
     nieuwe_lijst = []
     for letter in zin:
