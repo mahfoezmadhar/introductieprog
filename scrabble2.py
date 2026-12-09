@@ -24,7 +24,7 @@ def compute_letter_score(letter: str) -> int:
     """
     alfabet = "abcdefghijklmnopqrstuvwxyz"
     for letter in alfabet:
-        
+        for letter in POINTS
 
 if __name__ == '__main__':
     <Hoofdprogramma>
