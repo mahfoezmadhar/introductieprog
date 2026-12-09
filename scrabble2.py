@@ -12,7 +12,7 @@ def compute_score(word: str) -> int:
     """
     totaal = 0
     for letter in word:
-        totaal compute_letter_score(letter)
+        totaal += compute_letter_score(letter)
 
 def compute_letter_score(letter: str) -> int:
     """
