@@ -11,6 +11,7 @@ def special_sort(l: list[int]) -> list[int]:
     >>> special_sort([7])
     [7]
     >>> special_sort([5, 3, 2, 1, 4])
+    [1, 2, 3, 4, 5]
     """
     for pos in range(len(l)):
         laagste_getal = pos
