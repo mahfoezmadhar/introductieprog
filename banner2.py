@@ -12,7 +12,7 @@ def longest_word_from_list(lst: list[str]) -> str:
             langste_woord = woord
     return langste_woord
     
-def print_banner(nieuwe_lijst: list[str]) -> None:
+def print_banner(lst: list[str]) -> None:
     
     """
     >>> print_banner(["Margherita", "Tutta", "la", "Vita"])
