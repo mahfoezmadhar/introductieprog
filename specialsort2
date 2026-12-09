@@ -19,3 +19,4 @@ def selection_sort(l: list[int]) -> list[int]:
         l[pos], l[laagste_getal] = l[laagste_getal], l[pos]
     return l
              
+             
