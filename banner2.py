@@ -56,6 +56,5 @@ def string_to_list(zin: str) -> none:
     
 if __name__ == '__main__':
     zin = input()
-    y = print_banner(string_to_list(zin))
-    print(y)
+    print(print_banner(string_to_list(zin)))
         
