@@ -10,7 +10,7 @@ def special_sort(l: list[int]) -> list[int]:
     [-4, -2, 0, 5]
     >>> special_sort([7])
     [7]
-    
+    >>> special_sort([])
     """
     for pos in range(len(l)):
         laagste_getal = pos
