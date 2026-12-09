@@ -30,6 +30,7 @@ def compute_letter_score(letter: str) -> int:
     for index in range(len(alfabet)):
         if letter.lower() == alfabet[index]:
             getal =  POINTS[index]
+    return getal
             
 if __name__ == '__main__':
     word = input("speler 1: ")
