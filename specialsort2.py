@@ -1,6 +1,6 @@
 def special_sort(l: list[int]) -> list[int]:
     """
-    >>> selection_sort([6, 5, 4, 3, 2, 1])
+    >>> special_sort([6, 5, 4, 3, 2, 1])
     [1, 2, 3, 4, 5, 6]
     >>> selection_sort([1, 2, 3])
     [1, 2, 3]
