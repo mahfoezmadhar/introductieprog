@@ -22,6 +22,7 @@ def compute_letter_score(letter: str) -> int:
     >>> compute_letter_score("Z")
     10
     """
+    
 
 if __name__ == '__main__':
     <Hoofdprogramma>
