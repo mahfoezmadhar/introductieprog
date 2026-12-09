@@ -57,7 +57,5 @@ def string_to_list(zin: str) -> none:
     
     return nieuwe_lijst
     
-if __name__ == '__main__':
-    zin = input()
-    print_banner(string_to_list(zin))
+
         
