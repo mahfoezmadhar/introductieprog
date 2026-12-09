@@ -45,8 +45,6 @@ def string_to_list(zin: str) -> none:
     nieuw_woord = ""
     nieuwe_lijst = []
     for letter in zin:
-        if zin == '':
-            return []
         if letter not in " ":
             nieuw_woord += letter
         else:
