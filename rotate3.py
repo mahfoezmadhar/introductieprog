@@ -7,5 +7,5 @@
     
     """
     for index in range(len(lst) - 1):
-        
+        lst[index]
       
