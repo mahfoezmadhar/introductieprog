@@ -24,4 +24,4 @@ def interleave(lst1: list[object], lst2: list[object], keep: bool) -> list[objec
             i += 1 
             j += 1
         else:
-            if 
+            if lst1[i] not 
