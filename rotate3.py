@@ -6,5 +6,5 @@
     [2, 3, 1]
     
     """
-    
+    for index in range
       
