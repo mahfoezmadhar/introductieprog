@@ -6,6 +6,5 @@
     [2, 3, 1]
     
     """
-    for index in lst:
-        
+    for index in range()
       
