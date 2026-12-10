@@ -6,5 +6,6 @@
     [2, 3, 1]
     
     """
-    for index in range(len(lst) - 1)
+    for index in range(len(lst) - 1):
+        
       
