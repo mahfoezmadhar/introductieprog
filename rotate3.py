@@ -10,5 +10,5 @@
     for index in range(len(lst) - 1):
         lst[index] = lst[index + 1]
     lst[-1] = eerste
-    
+    return lst
       
