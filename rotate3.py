@@ -6,6 +6,7 @@
     [2, 3, 1]
     
     """
+    eerste = 
     for index in range(len(lst) - 1):
         lst[index] = lst[index + 1]
       
