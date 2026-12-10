@@ -13,3 +13,4 @@ def merge_lists(lst1: list[int], lst2: list[int]) -> list[int]:
     >>> merge_lists([1, 2], [])
     [1, 2]
     """
+    
