@@ -1,5 +1,5 @@
 def select_not_lower(strs: list[str]) -> list[object]:
     """
-    >>> select_not_lower('Roep', 'maar', )
+    >>> select_not_lower('Roep', 'maar', 'Hallo')
     
     """
