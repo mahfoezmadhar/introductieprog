@@ -19,4 +19,4 @@ def select_not_lower(strs: list[str]) -> list[object]:
         if hoofd >= 1:
             gekozen.append(woord)
         else:
-            
+            aa
