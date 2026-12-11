@@ -15,4 +15,8 @@ def select_not_lower(strs: list[str]) -> list[object]:
         for letter in woord:
             if letter.isupper():
                 hoofd += 1
-    print()
+        if hoofd >= 1:
+            gekozen.append(woord)
+        elif hoofd < 1:
+            overgeslagen += 1
+    return [gekozen, overgeslagen]
