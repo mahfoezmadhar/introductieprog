@@ -13,7 +13,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     hoofd = 0
     for woord in strs:
         if woord.islower() == False:
-                hoofd += 1
+            hoofd += 1
         if hoofd > 0:
             gekozen.append(woord)
         elif hoofd < 1:
