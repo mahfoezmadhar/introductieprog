@@ -1,1 +1,1 @@
-def select_not_
+def select_not_lower(strs)
