@@ -15,4 +15,5 @@ def select_not_lower(strs: list[str]) -> list[object]:
     for woord in strs:
         for letter in woord:
             if letter.islower() == False:
-                
+                hoofd += 1
+            
