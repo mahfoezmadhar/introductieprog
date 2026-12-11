@@ -10,7 +10,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     """
     nieuwe_lijst = []
     gekozen = []
-    aantal overgeslagen = 0
+    overgeslagen = 0
     hoofd = 0
     for woord in strs:
         for letter in woord:
@@ -19,4 +19,4 @@ def select_not_lower(strs: list[str]) -> list[object]:
         if hoofd >= 1:
             gekozen.append(woord)
         else:
-            aa
+            overgeslagen += 1
