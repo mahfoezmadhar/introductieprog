@@ -20,3 +20,4 @@ def select_not_lower(strs: list[str]) -> list[object]:
             gekozen.append(woord)
         else:
             overgeslagen += 1
+    return nieuwe
