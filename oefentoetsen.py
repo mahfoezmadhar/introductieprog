@@ -13,6 +13,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     for woord in strs:
         if not woord.islower():
             gekozen.append(woord)
-        
+        else:
+            
             
     return [gekozen, overgeslagen]
