@@ -6,7 +6,8 @@ def select_not_lower(strs: list[str]) -> list[object]:
     [[], 0]
     
     """
+    
     gekozen = []
-    aantal overgeslagen =
+    aantal overgeslagen = 0
     for woord in strs:
         for letters in woord:
