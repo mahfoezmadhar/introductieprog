@@ -4,7 +4,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     [['Roep', 'HALLO'], 1]
     >>> select_not_lower([])
     [[], 0]
-    >>> select_not_lower(['Raap', 'maar', 'HALLO'])
+    >>> select_not_lower(['Raap', 'Maar', 'HALLO'])
     
     """
     nieuwe_lijst = []
