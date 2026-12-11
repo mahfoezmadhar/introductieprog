@@ -6,6 +6,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     [[], 0]
     >>> select_not_lower(['Raap', 'Maar', 'HALLO'])
     
+    
     """
     nieuwe_lijst = []
     gekozen = []
