@@ -17,6 +17,6 @@ def select_not_lower(strs: list[str]) -> list[object]:
                 hoofd += 1
         if hoofd >= 1:
             gekozen.append(woord)
-        else:
+        elif hoofd < 1:
             overgeslagen += 1
     return [gekozen, overgeslagen]
