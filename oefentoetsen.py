@@ -11,6 +11,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     nieuwe_lijst = []
     gekozen = []
     aantal overgeslagen = 0
-    grote = 0
+    hoofd = 0
     for woord in strs:
-        for letters in woord:
+        for letter in woord:
+            if letter
