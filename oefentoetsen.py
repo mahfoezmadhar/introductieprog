@@ -17,3 +17,5 @@ def select_not_lower(strs: list[str]) -> list[object]:
             overgeslagen += 1
             
     return [gekozen, overgeslagen]
+    
+    
