@@ -33,13 +33,12 @@ def time_to_24_hours(s: str) -> str:
     niet = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11']
     wel = ['13', '14', '15', '16','17', '18','19', '20','21', '22','23']
     nieuwe_tijd = ''
-    for index in s:
-        if 'AM' in s:
-            if '12' in s:
-                nieuwe_tijd += '0'
-                for x in range(2, len(s) - 3):
-                    nieuwe_tijd += s[x]
-            else:
+    if 'AM' in s:
+        if '12' in s:
+            nieuwe_tijd += '0'
+            for x in range(2, len(s) - 3):
+                nieuwe_tijd += s[x]
+        else:
                 for x in range(len(s) - 3):
                     nieuwe_tijd += s[x]
         
