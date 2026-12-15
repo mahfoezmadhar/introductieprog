@@ -15,5 +15,5 @@ def switch_case(s:str) -> str:
         if letter.isupper():
             woord += letter.lower()
         elif letter.islower():
-            
+            woord += letter.upper()
             
