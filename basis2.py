@@ -73,7 +73,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
     if lst1 == ['']:
         return nieuwe_lijst
     for woord in lst1:
-        for letter in woord:
+        while i < len(woord)
             
             
             
