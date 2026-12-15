@@ -63,7 +63,7 @@ def time_to_24_hours(s: str) -> str:
 
 def remove_numbers(lst1: list[object]) -> list[str]:
     """
-    >>> remove_numbers
+    >>> remove_numbers([])
     
     
     """
