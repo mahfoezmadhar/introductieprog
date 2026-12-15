@@ -17,7 +17,7 @@ def split_capitalized(strs: list[str]) -> list[list[str]]:
     for woord in strs:
         if woord == '':
             geen.append(woord)
-        if woord[0].isupper():
+        elif woord[0].isupper():
             hoofdletter.append(woord)
         else:
             geen.append(woord)
