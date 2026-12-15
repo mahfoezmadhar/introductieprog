@@ -83,6 +83,8 @@ def remove_numbers(lst1: list[object]) -> list[str]:
         nieuwe_lijst.append(nieuw)
         nieuw = ''
     return nieuwe_lijst
+    
+
             
                 
             
