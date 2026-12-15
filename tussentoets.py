@@ -1,1 +1,1 @@
-def split_capitalized
+def split_capitalized(strs:)
