@@ -38,4 +38,5 @@ def peak_positions(values: list[int]) -> list[int]:
     
     
     """
-    for index in range(1, len(values) - 1)
+    for index in range(1, len(values) - 1):
+        if 
