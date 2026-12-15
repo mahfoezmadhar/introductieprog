@@ -83,7 +83,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
                 nieuw += woord[index]
             
             nieuwe_lijst.append(nieuw)
-        nieuw = ''
+            nieuw = ''
     return nieuwe_lijst
     
 def rotations(s: str) -> list[str]:
