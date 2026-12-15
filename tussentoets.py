@@ -103,7 +103,8 @@ def reverse_long_words(sentence: str, n: int) -> str:
         normaal += index
         niet += index
         if index == ' ':
-            if len(normaal) > 
+            if len(normaal) > n:
+                
     
             
             
