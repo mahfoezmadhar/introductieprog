@@ -73,18 +73,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
     if lst1 == ['']:
         return nieuwe_lijst
     for woord in lst1:
-        if len(woord) < 3 and woord[0] in "1234567890. ":
-            nieuwe_lijst.append(nieuw)
-        else:
-            for index in range(3):
-                if woord[index] not in '1234567890. ':
-                    nieuw += woord[index]
-            for index in range(3, len(woord)):
-                nieuw += woord[index]
-            
-            nieuwe_lijst.append(nieuw)
-            nieuw = ''
-    return nieuwe_lijst
+        for index in range()
     
 def rotations(s: str) -> list[str]:
     """
