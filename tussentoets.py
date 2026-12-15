@@ -112,7 +112,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
                 nieuwe_zin += niet + " "
                 niet = ''
                 normaal = ''
-            else:
+            el:
                 nieuwe_zin += normaal + ' '
                 normaal = ''
                 niet = ''
