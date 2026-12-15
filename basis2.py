@@ -75,7 +75,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
     nieuwe_lijst = []
     for woord in lst1:
         voor letter in woord:
-            if 
+            if letter in '1234567890'
             
                     
                 
