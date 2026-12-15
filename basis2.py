@@ -11,4 +11,5 @@ def switch_case(s:str) -> str:
     
     """
     for letter in s:
-        if s.isu
+        if s.isupper():
+            
