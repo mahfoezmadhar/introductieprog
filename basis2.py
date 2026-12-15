@@ -63,7 +63,7 @@ def time_to_24_hours(s: str) -> str:
 
 def remove_numbers(lst1: list[object]) -> list[str]:
     """
-    >>> remove_numbers(['l. these', '2. stories', '3. wear', '4. scars', '5. stretchmarks', '6. wrinkles'])
+    >>> remove_numbers(['1. these', '2. stories', '3. wear', '4. scars', '5. stretchmarks', '6. wrinkles'])
     ['these', 'stories', 'wear', 'scars', 'stretchmarks', 'wrinkles']
     >>> remove_numbers([''])
     []
