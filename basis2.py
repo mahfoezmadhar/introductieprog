@@ -92,6 +92,7 @@ def rotations(s: str) -> list[str]:
     []
     """
     nieuwe_lijst = []
+    if s not ''
     nieuwe_lijst.append(s)
     i = 0
     for letter in s:
