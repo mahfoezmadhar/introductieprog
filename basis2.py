@@ -5,6 +5,8 @@ def switch_case(s:str) -> str:
     >>> switch_case('HALLo')
     'hallO'
     >>> switch_case('')
+    ''
+    >>> switch_case
     
     
     
