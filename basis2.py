@@ -10,6 +10,7 @@ def switch_case(s:str) -> str:
     'opschieten!'
     
     """
+    woord = ''
     for letter in s:
         if s.isupper():
             
