@@ -92,7 +92,7 @@ def rotations(s: str) -> list[str]:
     []
     """
     nieuwe_lijst = []
-    n
+    nieuwe
     i = 0
     for letter in s:
         for index in range(i, len(s))
