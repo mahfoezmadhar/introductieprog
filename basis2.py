@@ -101,6 +101,8 @@ def rotations(s: str) -> list[str]:
             woord += s[index]
         if i == 0:
             woord += s[i]
+        else:
+            for index in range()
         nieuwe_lijst.append(woord)
         i += 1
         woord = ''
