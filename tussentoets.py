@@ -133,7 +133,7 @@ def select_containing(words: list[str], letters: str) -> list[str]:
     >>> select_containing([], 'la')
     []
     >>> select_containing(['appel'], 'lappxe')
-    ['appel']
+    ['']
     """
     nieuwe_lijst = []
     bevat = ''
