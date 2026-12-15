@@ -22,12 +22,12 @@ def switch_case(s:str) -> str:
             
 def time_to_24_hours(s: str) -> str:
     """
->>> time_to_24_hours("12:32 PM")
-'12:32'
->>> time_to_24_hours("9:12 AM")
-'9:12'
->>> time_to_24_hours("10:30 PM")
-'22:30'
+    >>> time_to_24_hours("12:32 PM")
+    '12:32'
+    >>> time_to_24_hours("9:12 AM")
+    '9:12'
+    >>> time_to_24_hours("10:30 PM")
+    '22:30'
     
     """
     p = ''
