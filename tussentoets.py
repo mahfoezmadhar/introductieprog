@@ -135,7 +135,7 @@ def select_containing(words: list[str], letters: str) -> list[str]:
     bevat = ''
     for woord in words:
         for teken in letters:
-            
+            if teken 
         
     
 
