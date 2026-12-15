@@ -116,7 +116,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
                 nieuwe_zin += normaal + ' '
                 normaal = ''
                 niet = ''
-            elif index == "."
+        elif index == "."
                 if len(normaal) > n:
                     nieuwe_zin += niet + '.'
 
