@@ -92,7 +92,8 @@ def rotations(s: str) -> list[str]:
     []
     """
     
-    
+    for letter in s:
+        
     
                 
             
