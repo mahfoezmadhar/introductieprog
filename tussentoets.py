@@ -58,7 +58,7 @@ def peak_positions(values: list[int]) -> list[int]:
     
 def repeat_charts(s: str, counts: list[int]) -> str:
     """
-    >>> repeat_charts()
+    >>> repeat_charts('abcde')
     
     
     
