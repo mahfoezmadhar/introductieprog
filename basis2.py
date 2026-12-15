@@ -30,7 +30,6 @@ def time_to_24_hours(s: str) -> str:
     '21:32' 
     
     """
-    nederlandsam = ['0', '01', '02', '03', '04', '05', ]
     nieuwe_tijd = ''
     for index in s:
         if 'AM' in s:
