@@ -10,4 +10,5 @@ def switch_case(s:str) -> str:
     'opschieten!'
     
     """
-    for 
+    for letter in s:
+        if 
