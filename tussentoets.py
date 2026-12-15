@@ -35,6 +35,7 @@ def peak_positions(values: list[int]) -> list[int]:
     [0, 3]
     >>> peak_positions([-100, -50, -1, -10])
     [2]
+    >>> peak_positions([])
     
     
     """
