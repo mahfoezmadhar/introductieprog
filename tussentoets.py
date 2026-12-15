@@ -92,7 +92,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
     ''
     >>> reverse_long_words('hallo', 3)
     'ollah'
-    
+    >>> reverse_long_words()
     
     """
             
