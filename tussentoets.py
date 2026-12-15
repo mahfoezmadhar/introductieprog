@@ -132,7 +132,8 @@ def select_containing(words: list[str], letters: str) -> list[str]:
     ['appel']
     """
     nieuwe_lijst = []
-    for woord in words
+    for woord in words:
+        
     
 
 
