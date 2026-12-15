@@ -73,6 +73,9 @@ def remove_numbers(lst1: list[object]) -> list[str]:
     ['', '', '']
     """
     
+    for woord in lst1:
+        voor letter in woord:
+            
                     
                 
                 
