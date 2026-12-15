@@ -43,7 +43,8 @@ def peak_positions(values: list[int]) -> list[int]:
         nieuwe_lijst.append(0)
     for index in range(1, len(values) - 1):
         if(
-        values[index] > values[index + 1] and values[index] > values[index - 1])
+        values[index] > values[index + 1]
+        and values[index] > values[index - 1])
         :
             nieuwe_lijst.append(index)
     if values[-1] > values[-2]:
