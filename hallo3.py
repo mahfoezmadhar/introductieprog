@@ -1,2 +1,2 @@
 hallo = '1213'
-print()
+print(hallo[len()])
