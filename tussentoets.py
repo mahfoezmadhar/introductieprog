@@ -120,7 +120,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
         nieuwe_zin += normaal
     return nieuwe_zin
     
-def select_containing(words: list[str])
+def select_containing(words: list[str], letters: str)
     
 
 
