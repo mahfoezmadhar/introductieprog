@@ -1,1 +1,1 @@
-def switch_case(s:str)
+def switch_case(s:str) -
