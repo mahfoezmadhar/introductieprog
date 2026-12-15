@@ -103,6 +103,7 @@ def rotations(s: str) -> list[str]:
             woord = ''
             i += 1
         
+        
     
                 
             
