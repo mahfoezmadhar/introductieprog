@@ -1,1 +1,1 @@
-def split_capitalized(strs:)
+def split_capitalized(strs: list[str])
