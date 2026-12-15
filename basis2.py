@@ -59,6 +59,9 @@ def time_to_24_hours(s: str) -> str:
                 nieuwe_tijd += s[x]
     return nieuwe_tijd
     
+
+
+
                     
                 
                 
