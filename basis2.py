@@ -31,10 +31,21 @@ def time_to_24_hours(s: str) -> str:
     
     """
     nieuwe_tijd = ''
-
-    for x in range(2, len(s) - 3):
-        nieuwe_tijd += s[x]
-
+    for index in s:
+        if 'AM' in s:
+            if '12' in s:
+                nieuwe_tijd += '0'
+                for x in range(2, len(s) - 3):
+                    nieuwe_tijd += s[x]
+            else:
+                for x in range(len(s) - 3):
+                    nieuwe_tijd += s[x]
+        
+        elif 'PM' in s:
+            if '12' in s:
+                for x in range(1, len(s) - 3):
+                    nieuwe_tijd += s[x]
+            else:
                 
     return nieuwe_tijd
                     
