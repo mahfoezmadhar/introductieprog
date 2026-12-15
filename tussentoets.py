@@ -14,4 +14,5 @@ def split_capitalized(strs: list[str]) -> list[list[str]]:
     hoofdletter = []
     geen = []
     for woord in strs:
-        if woord[0].is
+        if woord[0].isupper():
+            
