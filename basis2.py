@@ -91,7 +91,7 @@ def rotations(s: str) -> list[str]:
     >>> rotations('')
     []
     """
-    
+    i = 0
     for letter in s:
         
     
