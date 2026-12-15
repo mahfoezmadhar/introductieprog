@@ -18,4 +18,4 @@ def split_capitalized(strs: list[str]) -> list[list[str]]:
             hoofdletter.append(woord)
         else:
             geen.append(woord)
-    return 
+    return [hoofdletter]
