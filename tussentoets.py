@@ -83,6 +83,8 @@ def repeat_charts(s: str, counts: list[int]) -> str:
             nieuw += s[index]
     return nieuw
         
+        
+
             
             
             
