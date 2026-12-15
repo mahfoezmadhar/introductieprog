@@ -22,3 +22,6 @@ def split_capitalized(strs: list[str]) -> list[list[str]]:
         else:
             geen.append(woord)
     return [hoofdletter, geen]
+
+
+
