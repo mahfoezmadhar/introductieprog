@@ -61,7 +61,7 @@ def time_to_24_hours(s: str) -> str:
     
 
 
-def remove
+def remove_numbers
                     
                 
                 
