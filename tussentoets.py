@@ -87,7 +87,7 @@ def repeat_charts(s: str, counts: list[int]) -> str:
 def reverse_long_words(sentence: str, n: int) -> str:
     """
     >>> reverse_long_words('dit is een lange zin', 3)
-    
+    ''
     
     """
             
