@@ -1,2 +1,2 @@
 hallo = '1213'
-print(hallo[])
+print(hallo[0, 1])
