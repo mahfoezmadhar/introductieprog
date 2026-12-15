@@ -1,6 +1,7 @@
 def switch_case(s:str) -> str:
     """
-    switch_case('Hello, world!')
+    >>> switch_case('Hello, world!')
+    
     
     
     
