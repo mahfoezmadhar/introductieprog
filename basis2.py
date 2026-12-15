@@ -38,7 +38,7 @@ def time_to_24_hours(s: str) -> str:
     wel = ['13', '14', '15', '16','17', '18','19', '20','21', '22','23']
     nieuwe_tijd = ''
     if 'AM' in s:
-        if '12' in s:
+        if '12' in uur:
             nieuwe_tijd += '0'
             for x in range(2, len(s) - 3):
                 nieuwe_tijd += s[x]
