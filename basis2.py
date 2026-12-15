@@ -53,6 +53,7 @@ def time_to_24_hours(s: str) -> str:
                         nieuwe_tijd += wel[i]
                 for x in range(1, len(s) - 3):
                     nieuwe_tijd += x
+    return nieuwe_tijd
                     
                 
                 
