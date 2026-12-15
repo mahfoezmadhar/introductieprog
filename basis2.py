@@ -30,6 +30,7 @@ def time_to_24_hours(s: str) -> str:
     '21:32' 
     
     """
+    
     for index in s:
         if 'AM' in s:
             
