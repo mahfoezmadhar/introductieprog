@@ -77,7 +77,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
             nieuw += woord
         elif woord[0] in '1234567890':
             if woord[i] == ' '
-            for index in range(3, len(woord)):
+            for index in range(i + 1, len(woord)):
                 nieuw += woord[index]
         nieuwe_lijst.append(nieuw)
         nieuw = ''
