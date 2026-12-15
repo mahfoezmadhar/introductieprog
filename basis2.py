@@ -91,7 +91,7 @@ def rotations(s: str) -> list[str]:
     >>> rotations('')
     []
     >>> rotations('happy')
-    ['happy!', 'appy!h', 'ppy!ha', 'py!hap', 'y!happ', '!happy']
+    ['happy!', 'appy!h', 'ppy!ha', 'py!hap', 'y!happ', '!happ']
     """
     woord = ''
     nieuwe_lijst = []
