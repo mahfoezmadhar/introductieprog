@@ -52,7 +52,7 @@ def time_to_24_hours(s: str) -> str:
             for i in range(len(niet)):
                 if uur in niet[i]:
                     uur = wel[i]
-                nieuwe_tijd = uur + ':' + minuten
+                nieuwe_tijd = uur + ':' + minu
     return nieuwe_tijd
     
 
@@ -73,11 +73,9 @@ def remove_numbers(lst1: list[object]) -> list[str]:
     if lst1 == ['']:
         return nieuwe_lijst
     for woord in lst1:
-        for letter in range():
-            if woord[letter] not in '1234567890. ':
-                nieuw += woord[letter]
-        for letter in range(2, len(woord)):
-            nieuw += woord[letter]
+        for letter in woord:
+            if letter not in '1234567890. ':
+                nieuw += letter
         nieuwe_lijst.append(nieuw)
         nieuw = ''
     return nieuwe_lijst
