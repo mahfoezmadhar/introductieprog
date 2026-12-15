@@ -117,11 +117,11 @@ def reverse_long_words(sentence: str, n: int) -> str:
                 normaal = ''
                 niet = ''
         elif index == "."
-                if len(normaal) > n:
-                    nieuwe_zin += niet + '.'
+            if len(normaal) > n:
+                nieuwe_zin += niet + '.'
 
-                else:
-                    nieuwe_zin += normaal + '.'
+            else:
+                nieuwe_zin += normaal + '.'
     return nieuwe_zin
     
 def select_containing(words: list[str], letters: str) -> list[str]:
