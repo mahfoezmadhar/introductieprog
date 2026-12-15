@@ -70,7 +70,7 @@ def repeat_charts(s: str, counts: list[int]) -> str:
     """
     nieuw = ''
     for index in range(len(s)):
-        while index <= len(counts):
+        w index <= len(counts):
             i = counts[index]
             
             
