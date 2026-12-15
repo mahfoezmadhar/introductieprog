@@ -74,7 +74,8 @@ def remove_numbers(lst1: list[object]) -> list[str]:
         return nieuwe_lijst
     for woord in lst1:
         for index in range(1):
-            if woord[0] in '1234567890'
+            if woord[0] in '1234567890':
+                
     
 def rotations(s: str) -> list[str]:
     """
