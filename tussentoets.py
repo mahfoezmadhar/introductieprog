@@ -94,9 +94,9 @@ def reverse_long_words(sentence: str, n: int) -> str:
     'dit is een egnal zin'
     >>> reverse_long_words('', 3)
     ''
-    >>> reverse_long_words('hallo leuker', 3)
+    >>> reverse_long_words('hallo leuker.', 3)
     'ollah rekuel'
-    >>> reverse_long_words('dit is', 5)
+    >>> reverse_long_words('dit is.', 5)
     'dit is'
     
     """
