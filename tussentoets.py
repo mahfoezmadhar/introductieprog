@@ -95,9 +95,9 @@ def reverse_long_words(sentence: str, n: int) -> str:
     >>> reverse_long_words('', 3)
     ''
     >>> reverse_long_words('hallo leuker.', 3)
-    'ollah rekuel'
+    'ollah rekuel.'
     >>> reverse_long_words('dit is.', 5)
-    'dit is'
+    'dit is.'
     
     """
     normaal = ''
