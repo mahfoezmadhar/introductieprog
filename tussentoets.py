@@ -56,5 +56,13 @@ def peak_positions(values: list[int]) -> list[int]:
     return nieuwe_lijst
     
     
-def repeat_charts(s: str, counts: list[int]) -> str
+def repeat_charts(s: str, counts: list[int]) -> str:
+    """
+    
+    
+    
+    
+    
+    
+    """
             
