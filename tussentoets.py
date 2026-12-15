@@ -128,7 +128,7 @@ def select_containing(words: list[str], letters: str) -> list[str]:
     ['la', 'ma']
     >>> select_containing([], 'la')
     ''
-    >>> select_containing
+    >>> select_containing()
     """
     
 
