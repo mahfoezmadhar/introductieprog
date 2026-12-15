@@ -6,7 +6,7 @@ def switch_case(s:str) -> str:
     'hallO'
     >>> switch_case('')
     ''
-    >>> switch_case(OPSCHIETEN!)
+    >>> switch_case('OPSCHIETEN!)
     
     
     
