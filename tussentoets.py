@@ -41,6 +41,7 @@ def peak_positions(values: list[int]) -> list[int]:
     
     """
     nieuwe_lijst = []
+    if values == []
     if len(values) == 1:
         nieuwe_lijst.append(0)
     else:
