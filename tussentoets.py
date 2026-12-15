@@ -65,7 +65,7 @@ def repeat_charts(s: str, counts: list[int]) -> str:
     >>> repeat_charts('', [2, 0, 3])
     ''
     >>> repeat_charts('abcde', [])
-    
+    'abcde'
     
     
     
