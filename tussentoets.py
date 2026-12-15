@@ -73,3 +73,4 @@ def repeat_charts(s: str, counts: list[int]) -> str:
         while index <= len(counts):
             
             
+            
