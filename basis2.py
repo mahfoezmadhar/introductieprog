@@ -79,7 +79,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
             for index in range(len(woord))
                 if woord[index] in ' ' and woord[index - 1] in '.':
                     for i in range(index + 1, len(woord)):
-                    nieuw += woord[index]
+                    nieuw += woord[i]
         nieuwe_lijst.append(nieuw)
         nieuw = ''
     return nieuwe_lijst
