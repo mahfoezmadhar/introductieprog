@@ -30,6 +30,7 @@ def time_to_24_hours(s: str) -> str:
     '22:30'
     
     """
+    uur, 
     p = ''
     for index in range(2):
         p += s[index]
