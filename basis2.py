@@ -89,6 +89,7 @@ def rotations(s: str) -> list[str]:
     >>> rotations('happy!')
     ['happy! ', 'appy!h' , 'ppy!ha', 'py!hap', 'y!happ', '!happy']
     
+    
     """
     
                 
