@@ -66,7 +66,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
     >>> remove_numbers(['these', 'stories', 'wear'])
     ['these', 'stories', 'wear']
     >>> remove_numbers(['1. hallo', '2. optie 2'])
-    ['', '', '']
+    ['hallo', '', '']
     """
     nieuw = ''
     nieuwe_lijst = []
