@@ -86,7 +86,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
     
 def rotations(s: str) -> list[str]:
     """
-    
+    rotations
     
     """
                 
