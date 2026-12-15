@@ -20,4 +20,5 @@ def switch_case(s:str) -> str:
             woord += letter
     return woord
             
-def time_to_24_hours
+def time_to_24_hours(s: str) -> str:
+    
