@@ -91,6 +91,7 @@ def rotations(s: str) -> list[str]:
     >>> rotations('')
     []
     """
+    woord = ''
     nieuwe_lijst = []
     if s != '':
         nieuwe_lijst.append(s)
