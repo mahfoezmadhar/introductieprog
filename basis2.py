@@ -28,7 +28,7 @@ def time_to_24_hours(s: str) -> str:
     '0:32'
     >>> time_to_24_hours("9:32 PM")
     '21:32'
-    >>> time_to_24_hours("3:45")
+    >>> time_to_24_hours("3:45 PM")
     
     """
     p = ''
