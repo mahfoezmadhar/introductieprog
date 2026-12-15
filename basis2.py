@@ -42,6 +42,7 @@ def time_to_24_hours(s: str) -> str:
                     nieuwe_tijd += x
         
         elif 'pm' in s:
-            
+            if '12' in s:
+                
             
             
