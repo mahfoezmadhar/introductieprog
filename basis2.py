@@ -1,1 +1,1 @@
-def swit
+def switch_case(s:s)
