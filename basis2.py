@@ -80,7 +80,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
                 nieuw += letter
         nieuwe_lijst.append(nieuw)
         nieuw = ''
-    return nieu
+    return nieuwe_lijst
             
                 
             
