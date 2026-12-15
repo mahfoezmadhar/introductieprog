@@ -32,8 +32,6 @@ def time_to_24_hours(s: str) -> str:
     """
     uur, minuut = s.split(':')
     p = ''
-    for index in range(2):
-        p += s[index]
     niet = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11']
     wel = ['13', '14', '15', '16','17', '18','19', '20','21', '22','23']
     nieuwe_tijd = ''
