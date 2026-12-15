@@ -43,8 +43,5 @@ def time_to_24_hours(s: str) -> str:
         
         elif 'pm' in s:
             
-                
-                    
-        else:
             
             
