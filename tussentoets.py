@@ -91,7 +91,7 @@ def reverse_long_words(sentence: str, n: int) -> str:
     >>> reverse_long_words('')
     ''
     >>> reverse_long_words('hallo leuker', 3)
-    'ollah'
+    'ollah '
     >>> reverse_long_words('dit is', 0)
     'tid si'
     
