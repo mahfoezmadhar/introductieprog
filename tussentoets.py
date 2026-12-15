@@ -11,4 +11,5 @@ def split_capitalized(strs: list[str]) -> list[list[str]]:
     
     
     """
-    
+    for letter in strs:
+        
