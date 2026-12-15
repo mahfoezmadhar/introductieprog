@@ -68,7 +68,7 @@ def remove_numbers(lst1: list[object]) -> list[str]:
     >>> remove_numbers([''])
     []
     >>> remove_numbers(['these', 'stories', 'wear'])
-    
+    ['these', 'stories', 'wear']
     """
                     
                 
