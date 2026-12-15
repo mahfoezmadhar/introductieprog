@@ -99,7 +99,8 @@ def rotations(s: str) -> list[str]:
     for letter in range(len(s) - 1):
         for index in range(i + 1, len(s)):
             woord += s[index]
-        
+        if i == 0:
+            
         nieuwe_lijst.append(woord)
         i += 1
         woord = ''
