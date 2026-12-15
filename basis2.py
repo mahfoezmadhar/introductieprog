@@ -48,7 +48,7 @@ def time_to_24_hours(s: str) -> str:
                 for x in range(1, len(s) - 3):
                     nieuwe_tijd += x
             else:
-                for i in niet:
+                for i in rangeniet:
                     if i in s:
                         nieuwe_tijd += 
                     
