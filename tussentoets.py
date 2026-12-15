@@ -7,7 +7,7 @@ def split_capitalized(strs: list[str]) -> list[list[str]]:
     >>> split_capitalized([])
     [[], []]
     >>> split_capitalized('aMsterdam', 'fiets', 'Utrecht', '')
-    [['Utrecht'], ['aMsterdam', fiets', '']]
+    [['Utrecht'], ['aMsterdam', 'fiets', '']]
     
     
     """
