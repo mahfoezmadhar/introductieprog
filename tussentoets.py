@@ -69,7 +69,7 @@ def repeat_charts(s: str, counts: list[int]) -> str:
     
     """
     if s == '':
-        return woord =
+        return ''
     i = 0
     nieuw = ''
     while i < len(counts):
