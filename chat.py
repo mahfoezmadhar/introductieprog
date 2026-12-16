@@ -51,6 +51,8 @@ def visible_text(message: str) -> str:
             zin += index
         if index == '#':
             count += 1
+    if count % 2 != 0:
+        zichtbaar == False
         elif index != '#' and zichtbaar == True and count != 0:
             while i == 0:
                 zin += ' '
