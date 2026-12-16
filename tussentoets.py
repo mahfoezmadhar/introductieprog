@@ -65,13 +65,13 @@ def peak_positions(values: list[int]) -> list[int]:
     
 def repeat_chars(s: str, counts: list[int]) -> str:
     """
-    >>> repeat_charts('abcde', [2, 0, 3])
+    >>> repeat_chars('abcde', [2, 0, 3])
     'aacccde'
-    >>> repeat_charts('ab', [1, 2, 3, 0])
+    >>> repeat_chars('ab', [1, 2, 3, 0])
     'abb'
-    >>> repeat_charts('', [2, 0, 3])
+    >>> repeat_chars('', [2, 0, 3])
     ''
-    >>> repeat_charts('abcde', [])
+    >>> repeat_chars('abcde', [])
     'abcde'
     
     """
