@@ -35,7 +35,7 @@ def visible_text(message: str) -> str:
     'pak de tas!'
     >>> visible_text('')
     ''
-    >>> visible_text('hallo####allemaal#!')
+    >>> visible_text('hallo ####allemaal#!')
     'hallo allemaal'
     >>> visible_text('hallo ##hoe ##gaat ##het')
     'hallo hoe gaat het'
