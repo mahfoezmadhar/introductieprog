@@ -139,17 +139,7 @@ def select_containing(words: list[str], letters: str) -> list[str]:
     >>> select_containing(['appel'], 'lappxe')
     []
     """
-    nieuwe_lijst = []
-    bevat = ''
-    for woord in words:
-        for teken in letters:
-            if teken in woord:
-                bevat += teken
-        if bevat == letters:
-            nieuwe_lijst.append(woord)
-        bevat = ''
-    return nieuwe_lijst
-        
+
     
 
 
