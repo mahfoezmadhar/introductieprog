@@ -38,7 +38,7 @@ def visible_text(message: str) -> str:
     >>> visible_text('hallo####allemaal#!')
     'hallo allemaal'
     >>> visible_text('hallo')
-    hallo
+    'hallo
     
     """
     zin = ''
