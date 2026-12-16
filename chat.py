@@ -46,7 +46,7 @@ def visible_text(message: str) -> str:
     count = 0
     zichtbaar = True
     for index in message:
-        if index != '#':
+        if index != '#' and zichtbaar == True:
             woord += index
         if index == '#':
             if count == 0:
