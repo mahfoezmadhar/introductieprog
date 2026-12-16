@@ -15,7 +15,8 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     """
     aantal = 0
     over = 0
-    for index in range
+    for index in changes:
+        
 
 
 def visible_text(message: str) -> str:
