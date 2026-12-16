@@ -148,6 +148,7 @@ def select_containing(words: list[str], letters: str) -> list[str]:
         if letters == bevat:
             nieuwe_lijst.append(woord)
         bevat = ''
+    return 
             
 
     
