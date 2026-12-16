@@ -31,7 +31,7 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
 
 def visible_text(message: str) -> str:
     """
-    >>> visible_text('pak#de tas##!')
+    >>> visible_text('pak#rode#de tas##!')
     
     
     """
