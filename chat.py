@@ -6,7 +6,7 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     """
     >>> bus_ride(5, [3, 4, -2, 0, 1])
     >>> bus_ride(0, [3, 2, -1, 3, 2])
-    
+    []
     """
     pass
 
