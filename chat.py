@@ -48,6 +48,7 @@ def visible_text(message: str) -> str:
         zichtbaar = False
         woord += message[index]
         if message[index] == '#':
+            
             count += 1
         if 
 
