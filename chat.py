@@ -17,7 +17,8 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     aantal = 0
     over = 0
     for reizigers in changes:
-        aantal
+        aantal += reizigers
+        
         
 
 
