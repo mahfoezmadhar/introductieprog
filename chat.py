@@ -1,35 +1,36 @@
+
 # Schrijf vier doctests per functie in de docstring. Vervang pass door je code.
 
 
-def split_edges(words: list[str]) -> list[list[str]]:
+def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     """
     
     """
     pass
 
 
-def rise_starts(values: list[int]) -> list[int]:
+def visible_text(message: str) -> str:
     """
     
     """
     pass
 
 
-def take_blocks(s: str, sizes: list[int]) -> list[str]:
+def opens_safe(keys: list[int], code: int) -> bool:
     """
     
     """
     pass
 
 
-def longest_open_word(sentence: str) -> str:
+def score_history(commands: str) -> list[int]:
     """
     
     """
     pass
 
 
-def one_difference(words: list[str], target: str) -> list[str]:
+def toggle_lamps(n: int, steps: list[int]) -> str:
     """
     
     """
