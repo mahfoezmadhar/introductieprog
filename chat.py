@@ -33,6 +33,7 @@ def visible_text(message: str) -> str:
     """
     >>> visible_text('pak#de tas##!')
     
+    
     """
     pass
 
