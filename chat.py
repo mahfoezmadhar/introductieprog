@@ -52,7 +52,7 @@ def visible_text(message: str) -> str:
                 zin += woord
                 woord = ''
             elif count % 2 == 0:
-                
+                zin +=
             count += 1
         if 
 
