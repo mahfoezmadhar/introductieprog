@@ -19,7 +19,7 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     for reizigers in changes:
         aantal += reizigers
         if aantal < capacity:
-            
+            nieuwe_lijst.append()
         
 
 
