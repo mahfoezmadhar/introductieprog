@@ -53,6 +53,7 @@ def visible_text(message: str) -> str:
             while i = 0:
                 zin += ' '
                 i += 1
+            
         
         if index == '#':
             count += 1
