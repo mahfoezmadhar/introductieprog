@@ -46,7 +46,7 @@ def visible_text(message: str) -> str:
         zichtbaar = False
         if message[index] == '#':
             count += 1
-        
+        if 
 
 
 def opens_safe(keys: list[int], code: int) -> bool:
