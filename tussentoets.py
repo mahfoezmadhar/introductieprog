@@ -141,7 +141,8 @@ def select_containing(words: list[str], letters: str) -> list[str]:
     """
     nieuwe_lijst = []
     for woord in words:
-        for 
+        for teken in letters:
+            
 
     
 
