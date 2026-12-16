@@ -13,6 +13,7 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     >>> bus_ride(3, [0, 0, 0, 0, 0])
     [0, 0, 0, 0, 0]
     """
+    aantal = 0
     
 
 
