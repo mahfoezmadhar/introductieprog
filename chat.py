@@ -32,6 +32,7 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
 def visible_text(message: str) -> str:
     """
     
+    
     """
     pass
 
