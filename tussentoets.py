@@ -82,7 +82,7 @@ def repeat_charts(s: str, counts: list[int]) -> str:
             woord += s[i]
             j += 1
         j = 0
-        
+        i += 1
         
         
         
