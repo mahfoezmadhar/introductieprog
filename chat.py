@@ -35,7 +35,7 @@ def visible_text(message: str) -> str:
     'pak de tas'
     >>> visible_text('')
     ''
-    >>> 
+    >>> visible_text
     
     """
     pass
