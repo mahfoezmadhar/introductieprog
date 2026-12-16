@@ -41,7 +41,7 @@ def visible_text(message: str) -> str:
     hallo
     
     """
-    
+    for index in 
 
 
 def opens_safe(keys: list[int], code: int) -> bool:
