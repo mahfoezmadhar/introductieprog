@@ -50,6 +50,7 @@ def visible_text(message: str) -> str:
         if message[index] == '#':
             if count == 0:
                 
+                
             count += 1
         if 
 
