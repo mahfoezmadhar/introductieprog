@@ -60,8 +60,6 @@ def visible_text(message: str) -> str:
                 zin += ' '
                 i += 1
             zin += index
-    if count % 2 != 0:
-        zichtbaar == False
 
     return zin
 
