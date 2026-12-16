@@ -10,7 +10,7 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     [0, 0, 0, 0, 0]
     >>> bus_ride(3, [])
     []
-    
+    >>> bus_ride(3, [, 0, 0, 0, 0])
     """
     pass
 
