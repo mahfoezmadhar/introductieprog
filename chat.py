@@ -55,7 +55,7 @@ def visible_text(message: str) -> str:
                 zin += ' ' + woord
                 woord = ''
             count += 1
-    
+    return zin
 
 
 def opens_safe(keys: list[int], code: int) -> bool:
