@@ -52,7 +52,8 @@ def visible_text(message: str) -> str:
                 zin += woord
                 woord = ''
             elif zichtbaarheid == True and count != 0:
-                
+                zin += ' ' + woord
+                woord = ''
             count += 1
             if count % 2 != 0:
                 zichtbaar = False
