@@ -146,7 +146,7 @@ def select_containing(words: list[str], letters: str) -> list[str]:
             if teken in woord:
                 bevat += teken
         if letters == bevat:
-            
+            nieuwe_lijst.append()
             
 
     
