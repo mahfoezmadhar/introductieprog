@@ -16,6 +16,8 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     nieuwe_lijst = []
     aantal = 0
     over = 0
+    if changes == []:
+        return []
     for reizigers in changes:
         aantal += reizigers
         if aantal < capacity:
