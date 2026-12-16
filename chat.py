@@ -51,7 +51,8 @@ def visible_text(message: str) -> str:
             count += 1
             if count % 2 != 0:
                 zichtbaar == False
-            else
+            else:
+                zichtbaar == True
             else:
                 zichtbaar == Tr
         if index != '#' and zichtbaar == True and count == 0:
