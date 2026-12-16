@@ -42,6 +42,7 @@ def visible_text(message: str) -> str:
     
     """
     for index in message:
+        zichtbaar = False
         
 
 
