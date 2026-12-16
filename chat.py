@@ -17,6 +17,7 @@ def bus_ride(capacity: int, changes: list[int]) -> list[int]:
     over = 0
     for reizigers in changes:
         
+        
 
 
 def visible_text(message: str) -> str:
